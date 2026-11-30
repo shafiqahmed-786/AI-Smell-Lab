@@ -1,0 +1,23 @@
+[PASS] dataset checksum pinned
+[PASS] valid SMILES vanillin
+[PASS] invalid SMILES rejected
+[PASS] formula/MW vanillin
+[PASS] model loads offline, 138 labels
+[PASS] values in [0,1]
+[PASS] invalid input returns error object
+[PASS] model metadata complete
+[PASS] mixture weights normalised
+[PASS] similarity finds query itself first
+[PASS] batch handles invalid rows
+[PASS] six recipes
+[PASS] simulator reproducible, shape (5,8), in [0,1]
+[PASS] e-nose predicts all six samples
+[PASS] e-nose abstains on extreme input
+[PASS] serial v2 line parses
+[PASS] error sentinel (-1) is invalid
+[PASS] simulated recording completes
+[PASS] verify: artifacts present
+[PASS] molecular bundle matches manifest checksum
+[SKIP] streamlit not installed (UI checks skipped)
+
+20/20 checks passed

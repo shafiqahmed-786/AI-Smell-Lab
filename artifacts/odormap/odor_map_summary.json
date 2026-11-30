@@ -1,0 +1,329 @@
+{
+  "method": "PCA(20, randomized) on 2048-bit circular fingerprints; k-means on the 20 components",
+  "umap": "not evaluated (dependency not installed)",
+  "explained_variance_ratio_pc1_pc2": [
+    0.07124261558055878,
+    0.05582476034760475
+  ],
+  "explained_variance_ratio_first20_total": 0.39616984128952026,
+  "n_clusters": 12,
+  "clusters": [
+    {
+      "cluster": 0,
+      "size": 506,
+      "enriched_descriptors_(label,lift,count)": [
+        [
+          "winey",
+          4.5,
+          101
+        ],
+        [
+          "brandy",
+          3.99,
+          17
+        ],
+        [
+          "cognac",
+          3.78,
+          43
+        ],
+        [
+          "oily",
+          3.35,
+          132
+        ]
+      ]
+    },
+    {
+      "cluster": 1,
+      "size": 494,
+      "enriched_descriptors_(label,lift,count)": [
+        [
+          "hazelnut",
+          7.57,
+          39
+        ],
+        [
+          "popcorn",
+          6.44,
+          23
+        ],
+        [
+          "leathery",
+          4.48,
+          24
+        ],
+        [
+          "roasted",
+          4.37,
+          132
+        ]
+      ]
+    },
+    {
+      "cluster": 2,
+      "size": 517,
+      "enriched_descriptors_(label,lift,count)": [
+        [
+          "musk",
+          4.23,
+          43
+        ],
+        [
+          "tobacco",
+          3.97,
+          42
+        ],
+        [
+          "terpenic",
+          3.93,
+          20
+        ],
+        [
+          "orris",
+          3.92,
+          24
+        ]
+      ]
+    },
+    {
+      "cluster": 3,
+      "size": 666,
+      "enriched_descriptors_(label,lift,count)": [
+        [
+          "chamomile",
+          4.59,
+          19
+        ],
+        [
+          "sour",
+          3.95,
+          38
+        ],
+        [
+          "rummy",
+          3.36,
+          40
+        ],
+        [
+          "ketonic",
+          3.27,
+          21
+        ]
+      ]
+    },
+    {
+      "cluster": 4,
+      "size": 313,
+      "enriched_descriptors_(label,lift,count)": [
+        [
+          "cucumber",
+          11.07,
+          32
+        ],
+        [
+          "melon",
+          7.84,
+          65
+        ],
+        [
+          "pear",
+          5.88,
+          48
+        ],
+        [
+          "fruit skin",
+          5.82,
+          19
+        ]
+      ]
+    },
+    {
+      "cluster": 5,
+      "size": 472,
+      "enriched_descriptors_(label,lift,count)": [
+        [
+          "cedar",
+          6.68,
+          31
+        ],
+        [
+          "sandalwood",
+          5.57,
+          19
+        ],
+        [
+          "pine",
+          5.28,
+          39
+        ],
+        [
+          "cooling",
+          5.21,
+          40
+        ]
+      ]
+    },
+    {
+      "cluster": 6,
+      "size": 559,
+      "enriched_descriptors_(label,lift,count)": [
+        [
+          "garlic",
+          5.2,
+          70
+        ],
+        [
+          "alcoholic",
+          5.18,
+          61
+        ],
+        [
+          "malty",
+          5.13,
+          19
+        ],
+        [
+          "onion",
+          4.68,
+          93
+        ]
+      ]
+    },
+    {
+      "cluster": 7,
+      "size": 207,
+      "enriched_descriptors_(label,lift,count)": [
+        [
+          "bergamot",
+          14.29,
+          19
+        ],
+        [
+          "lemon",
+          9.21,
+          31
+        ],
+        [
+          "lavender",
+          6.57,
+          12
+        ],
+        [
+          "ozone",
+          6.17,
+          10
+        ]
+      ]
+    },
+    {
+      "cluster": 8,
+      "size": 311,
+      "enriched_descriptors_(label,lift,count)": [
+        [
+          "lactonic",
+          5.74,
+          24
+        ],
+        [
+          "coconut",
+          4.58,
+          26
+        ],
+        [
+          "cognac",
+          4.29,
+          30
+        ],
+        [
+          "jasmin",
+          4.04,
+          26
+        ]
+      ]
+    },
+    {
+      "cluster": 9,
+      "size": 127,
+      "enriched_descriptors_(label,lift,count)": [
+        [
+          "coffee",
+          12.84,
+          36
+        ],
+        [
+          "beefy",
+          6.39,
+          7
+        ],
+        [
+          "strawberry",
+          5.61,
+          7
+        ],
+        [
+          "caramellic",
+          5.37,
+          32
+        ]
+      ]
+    },
+    {
+      "cluster": 10,
+      "size": 277,
+      "enriched_descriptors_(label,lift,count)": [
+        [
+          "clove",
+          13.23,
+          25
+        ],
+        [
+          "vanilla",
+          13.13,
+          81
+        ],
+        [
+          "anisic",
+          8.89,
+          43
+        ],
+        [
+          "smoky",
+          7.5,
+          30
+        ]
+      ]
+    },
+    {
+      "cluster": 11,
+      "size": 534,
+      "enriched_descriptors_(label,lift,count)": [
+        [
+          "hyacinth",
+          6.6,
+          41
+        ],
+        [
+          "orangeflower",
+          6.22,
+          22
+        ],
+        [
+          "honey",
+          5.47,
+          92
+        ],
+        [
+          "cinnamon",
+          5.23,
+          37
+        ]
+      ]
+    }
+  ],
+  "n_random_pairs": 29992,
+  "spearman_2d_distance_vs_label_jaccard": -0.07202593477451918,
+  "spearman_20d_distance_vs_label_jaccard": -0.020565755818907513,
+  "spearman_tanimoto_vs_label_jaccard_(first_5000_pairs)": 0.25840050816426263,
+  "interpretation": "Correlations are weak; 2-D proximity must not be read as odor similarity."
+}

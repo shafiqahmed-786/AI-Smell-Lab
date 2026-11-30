@@ -1,0 +1,163 @@
+{
+  "selected": {
+    "classifier": "svm_rbf",
+    "uses_humidity_reading": false,
+    "regime": "randomized",
+    "selection_rule": "highest validation macro-F1 (randomized regime, standard conditions)"
+  },
+  "selected_confusion_matrix_standard": {
+    "labels": [
+      "Coffee",
+      "Vanilla",
+      "Mint",
+      "Lemon",
+      "Banana",
+      "Wood Smoke"
+    ],
+    "matrix": [
+      [
+        122,
+        3,
+        5,
+        0,
+        11,
+        9
+      ],
+      [
+        2,
+        118,
+        0,
+        0,
+        0,
+        30
+      ],
+      [
+        9,
+        0,
+        90,
+        21,
+        29,
+        1
+      ],
+      [
+        0,
+        0,
+        19,
+        131,
+        0,
+        0
+      ],
+      [
+        9,
+        1,
+        32,
+        1,
+        100,
+        7
+      ],
+      [
+        11,
+        40,
+        3,
+        0,
+        12,
+        84
+      ]
+    ]
+  },
+  "sniff_averaging_selected": {
+    "1": {
+      "accuracy": 0.71,
+      "macro_f1": 0.7097698538605592
+    },
+    "3": {
+      "accuracy": 0.8111111111111111,
+      "macro_f1": 0.8104313329188496
+    },
+    "5": {
+      "accuracy": 0.8277777777777777,
+      "macro_f1": 0.8279410343034218
+    },
+    "10": {
+      "accuracy": 0.8388888888888889,
+      "macro_f1": 0.8391481383031922
+    }
+  },
+  "scenario_descriptions": {
+    "v1_like_conditions": "Narrow nominal conditions emulating the v1 protocol (30-70 %RH, sigma 0.05, no nuisance variation).",
+    "standard": "Held-out samples from the training-time randomised distribution (new seeds).",
+    "increased_noise": "Measurement noise sigma 0.12-0.20 (training: 0.03-0.08).",
+    "humidity_shift": "Humidity 82-95 %RH, outside the 20-80 %RH training range.",
+    "sensor_drift": "Drift magnitude 4x training, late in the drift timeline.",
+    "mixture_ratio_shift": "Component-ratio log-sd 0.8 (training: 0.3).",
+    "partial_component_removal": "Two minor components removed from each mixture, remainder renormalised.",
+    "novel_mixtures": "50/50 blends of two known smell recipes (a combination never seen in training).",
+    "out_of_distribution": "Common VOCs belonging to none of the six classes (single compounds and 2-3 compound mixtures)."
+  },
+  "bundle": {
+    "path": "models/nose_v2/bundle.joblib",
+    "sha256": "c5d903188a52ec35bf0e4f285057bb272735c3c4da666afbff509676a8a6000e",
+    "bytes": 154477
+  },
+  "simulator": {
+    "simulator_version": "2.0.0",
+    "n_channels": 8,
+    "config": {
+      "humidity_range": [
+        20.0,
+        80.0
+      ],
+      "conc_range": [
+        0.6,
+        1.6
+      ],
+      "ratio_sigma": 0.3,
+      "noise_sigma_range": [
+        0.03,
+        0.08
+      ],
+      "gain_sigma": 0.05,
+      "baseline_sigma": 0.02,
+      "background_sigma": 0.03,
+      "drift_scale": 0.02,
+      "drift_time_range": [
+        0.0,
+        0.5
+      ],
+      "n_sniffs": 1,
+      "humidity_meas_sigma": 1.5
+    },
+    "limitation": "Simulation with ASSUMED nuisance parameters; not a physical model of a BME688 or any validated sensor."
+  },
+  "narrow_config": {
+    "humidity_range": [
+      30.0,
+      70.0
+    ],
+    "conc_range": [
+      1.0,
+      1.0
+    ],
+    "ratio_sigma": 0.0,
+    "noise_sigma_range": [
+      0.05,
+      0.05
+    ],
+    "gain_sigma": 0.0,
+    "baseline_sigma": 0.0,
+    "background_sigma": 0.0,
+    "drift_scale": 0.0,
+    "drift_time_range": [
+      0.0,
+      0.0
+    ],
+    "n_sniffs": 1,
+    "humidity_meas_sigma": 1.5
+  },
+  "sample_counts": {
+    "train_per_class": 600,
+    "val_per_class": 200,
+    "test_per_class": 150
+  },
+  "seconds": 44.1
+}

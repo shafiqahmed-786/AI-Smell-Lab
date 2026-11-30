@@ -1,0 +1,74 @@
+{
+  "created_utc": "2026-11-21T10:42:54+00:00",
+  "python": "3.12.3",
+  "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+  "libraries": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "streamlit": null,
+    "rdkit": null,
+    "pyserial": null,
+    "plotly": null
+  },
+  "task": "molecular odor experiments",
+  "featurizer": "builtin-ecfp4-2048@1.0.0",
+  "dataset": {
+    "path": "data/raw/curated_GS_LF_merged_4983.csv",
+    "sha256": "0c18b6e9f0f99b772203ba4da30a96b3d60db700349376cbafe23512a9baa704",
+    "rows": 4983,
+    "labels": 138
+  },
+  "seeds": {
+    "main": 42,
+    "stability": [
+      43,
+      44,
+      45
+    ]
+  },
+  "split_methodology": {
+    "random": "70/15/15 permutation",
+    "scaffold": "balanced randomised Murcko-style group split; best of 300 seeded candidates by label coverage (labels only)",
+    "v1_reference": "random 85/15 (sklearn train_test_split, seed 42)"
+  },
+  "evaluation": {
+    "half_sample_B": 200,
+    "ci": "95% half-sample (delete-d jackknife, d=n/2) normal interval around the point estimate; molecule-level, ignores scaffold clustering",
+    "selection": "highest validation macro average precision on the scaffold split"
+  },
+  "model_grid": {
+    "feature_sets": [
+      "fp",
+      "fp+core",
+      "fp+ext"
+    ],
+    "models": [
+      "lr_balanced",
+      "lr_unweighted",
+      "extra_trees",
+      "random_forest",
+      "tanimoto_knn"
+    ]
+  },
+  "selected": {
+    "split": "scaffold",
+    "feature_set": "fp+ext",
+    "model": "random_forest",
+    "params": {
+      "n_estimators": 100,
+      "min_samples_leaf": 3,
+      "max_features": "sqrt",
+      "random_state": 42
+    }
+  },
+  "bundle": {
+    "path": "models/smell_model_v2/bundle.joblib",
+    "sha256": "64ec466462bc65be78cf3af6682816c7767997392b165eb156ff0217341aaed2",
+    "bytes": 9960556,
+    "outputs_are_calibrated_probabilities": true
+  }
+}

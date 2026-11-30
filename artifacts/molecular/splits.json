@@ -1,0 +1,2321 @@
+{
+  "random": {
+    "strategy": "random",
+    "seed": 42,
+    "n_trials": 1,
+    "notes": [],
+    "n_train": 3488,
+    "n_val": 747,
+    "n_test": 748,
+    "n_groups": {
+      "train": 570,
+      "val": 231,
+      "test": 213
+    },
+    "group_overlap_counts": {
+      "train&val": 156,
+      "train&test": 144,
+      "val&test": 96
+    },
+    "test_molecules_whose_group_is_in_train": 675,
+    "test_molecules_whose_group_is_in_train_fraction": 0.9024,
+    "val_molecules_whose_group_is_in_train": 670,
+    "test_molecules_with_identical_graph_in_train_(WL_hash)": 2,
+    "label_coverage_labels_with_>=1_positive": {
+      "train": 138,
+      "val": 138,
+      "test": 138
+    },
+    "labels_total": 138,
+    "labels_with_zero_test_positives": [],
+    "labels_with_zero_val_positives": [],
+    "labels_with_zero_train_positives": [],
+    "per_label_support": {
+      "alcoholic": {
+        "train": 69,
+        "val": 17,
+        "test": 19
+      },
+      "aldehydic": {
+        "train": 104,
+        "val": 22,
+        "test": 18
+      },
+      "alliaceous": {
+        "train": 92,
+        "val": 13,
+        "test": 21
+      },
+      "almond": {
+        "train": 58,
+        "val": 16,
+        "test": 13
+      },
+      "amber": {
+        "train": 76,
+        "val": 13,
+        "test": 12
+      },
+      "animal": {
+        "train": 90,
+        "val": 15,
+        "test": 19
+      },
+      "anisic": {
+        "train": 61,
+        "val": 12,
+        "test": 14
+      },
+      "apple": {
+        "train": 213,
+        "val": 41,
+        "test": 54
+      },
+      "apricot": {
+        "train": 60,
+        "val": 9,
+        "test": 9
+      },
+      "aromatic": {
+        "train": 53,
+        "val": 10,
+        "test": 13
+      },
+      "balsamic": {
+        "train": 196,
+        "val": 56,
+        "test": 46
+      },
+      "banana": {
+        "train": 88,
+        "val": 20,
+        "test": 20
+      },
+      "beefy": {
+        "train": 33,
+        "val": 3,
+        "test": 7
+      },
+      "bergamot": {
+        "train": 25,
+        "val": 6,
+        "test": 1
+      },
+      "berry": {
+        "train": 100,
+        "val": 30,
+        "test": 26
+      },
+      "bitter": {
+        "train": 43,
+        "val": 10,
+        "test": 11
+      },
+      "black currant": {
+        "train": 27,
+        "val": 2,
+        "test": 14
+      },
+      "brandy": {
+        "train": 30,
+        "val": 5,
+        "test": 7
+      },
+      "burnt": {
+        "train": 128,
+        "val": 29,
+        "test": 29
+      },
+      "buttery": {
+        "train": 97,
+        "val": 19,
+        "test": 23
+      },
+      "cabbage": {
+        "train": 30,
+        "val": 12,
+        "test": 4
+      },
+      "camphoreous": {
+        "train": 86,
+        "val": 20,
+        "test": 26
+      },
+      "caramellic": {
+        "train": 166,
+        "val": 31,
+        "test": 37
+      },
+      "cedar": {
+        "train": 38,
+        "val": 9,
+        "test": 2
+      },
+      "celery": {
+        "train": 33,
+        "val": 5,
+        "test": 4
+      },
+      "chamomile": {
+        "train": 23,
+        "val": 2,
+        "test": 6
+      },
+      "cheesy": {
+        "train": 124,
+        "val": 32,
+        "test": 31
+      },
+      "cherry": {
+        "train": 53,
+        "val": 14,
+        "test": 15
+      },
+      "chocolate": {
+        "train": 42,
+        "val": 11,
+        "test": 16
+      },
+      "cinnamon": {
+        "train": 43,
+        "val": 10,
+        "test": 13
+      },
+      "citrus": {
+        "train": 269,
+        "val": 54,
+        "test": 56
+      },
+      "clean": {
+        "train": 67,
+        "val": 16,
+        "test": 14
+      },
+      "clove": {
+        "train": 26,
+        "val": 4,
+        "test": 4
+      },
+      "cocoa": {
+        "train": 78,
+        "val": 18,
+        "test": 22
+      },
+      "coconut": {
+        "train": 66,
+        "val": 14,
+        "test": 11
+      },
+      "coffee": {
+        "train": 72,
+        "val": 18,
+        "test": 20
+      },
+      "cognac": {
+        "train": 74,
+        "val": 18,
+        "test": 20
+      },
+      "cooked": {
+        "train": 64,
+        "val": 9,
+        "test": 14
+      },
+      "cooling": {
+        "train": 61,
+        "val": 9,
+        "test": 11
+      },
+      "cortex": {
+        "train": 39,
+        "val": 10,
+        "test": 7
+      },
+      "coumarinic": {
+        "train": 38,
+        "val": 8,
+        "test": 14
+      },
+      "creamy": {
+        "train": 130,
+        "val": 36,
+        "test": 24
+      },
+      "cucumber": {
+        "train": 38,
+        "val": 6,
+        "test": 2
+      },
+      "dairy": {
+        "train": 91,
+        "val": 26,
+        "test": 6
+      },
+      "dry": {
+        "train": 121,
+        "val": 26,
+        "test": 19
+      },
+      "earthy": {
+        "train": 224,
+        "val": 50,
+        "test": 54
+      },
+      "ethereal": {
+        "train": 191,
+        "val": 50,
+        "test": 46
+      },
+      "fatty": {
+        "train": 430,
+        "val": 90,
+        "test": 78
+      },
+      "fermented": {
+        "train": 97,
+        "val": 23,
+        "test": 27
+      },
+      "fishy": {
+        "train": 53,
+        "val": 11,
+        "test": 14
+      },
+      "floral": {
+        "train": 753,
+        "val": 164,
+        "test": 183
+      },
+      "fresh": {
+        "train": 376,
+        "val": 72,
+        "test": 85
+      },
+      "fruit skin": {
+        "train": 35,
+        "val": 6,
+        "test": 11
+      },
+      "fruity": {
+        "train": 1334,
+        "val": 292,
+        "test": 276
+      },
+      "garlic": {
+        "train": 86,
+        "val": 15,
+        "test": 19
+      },
+      "gassy": {
+        "train": 27,
+        "val": 3,
+        "test": 5
+      },
+      "geranium": {
+        "train": 35,
+        "val": 15,
+        "test": 11
+      },
+      "grape": {
+        "train": 60,
+        "val": 11,
+        "test": 20
+      },
+      "grapefruit": {
+        "train": 54,
+        "val": 10,
+        "test": 10
+      },
+      "grassy": {
+        "train": 41,
+        "val": 13,
+        "test": 10
+      },
+      "green": {
+        "train": 1021,
+        "val": 222,
+        "test": 203
+      },
+      "hawthorn": {
+        "train": 18,
+        "val": 6,
+        "test": 10
+      },
+      "hay": {
+        "train": 51,
+        "val": 10,
+        "test": 13
+      },
+      "hazelnut": {
+        "train": 37,
+        "val": 6,
+        "test": 9
+      },
+      "herbal": {
+        "train": 541,
+        "val": 109,
+        "test": 106
+      },
+      "honey": {
+        "train": 101,
+        "val": 32,
+        "test": 24
+      },
+      "hyacinth": {
+        "train": 42,
+        "val": 13,
+        "test": 3
+      },
+      "jasmin": {
+        "train": 67,
+        "val": 17,
+        "test": 19
+      },
+      "juicy": {
+        "train": 33,
+        "val": 8,
+        "test": 10
+      },
+      "ketonic": {
+        "train": 27,
+        "val": 12,
+        "test": 9
+      },
+      "lactonic": {
+        "train": 45,
+        "val": 16,
+        "test": 6
+      },
+      "lavender": {
+        "train": 30,
+        "val": 7,
+        "test": 7
+      },
+      "leafy": {
+        "train": 92,
+        "val": 26,
+        "test": 21
+      },
+      "leathery": {
+        "train": 40,
+        "val": 8,
+        "test": 6
+      },
+      "lemon": {
+        "train": 54,
+        "val": 12,
+        "test": 15
+      },
+      "lily": {
+        "train": 49,
+        "val": 10,
+        "test": 12
+      },
+      "malty": {
+        "train": 18,
+        "val": 11,
+        "test": 4
+      },
+      "meaty": {
+        "train": 211,
+        "val": 42,
+        "test": 46
+      },
+      "medicinal": {
+        "train": 51,
+        "val": 7,
+        "test": 13
+      },
+      "melon": {
+        "train": 95,
+        "val": 16,
+        "test": 21
+      },
+      "metallic": {
+        "train": 98,
+        "val": 20,
+        "test": 16
+      },
+      "milky": {
+        "train": 64,
+        "val": 13,
+        "test": 10
+      },
+      "mint": {
+        "train": 165,
+        "val": 28,
+        "test": 33
+      },
+      "muguet": {
+        "train": 38,
+        "val": 7,
+        "test": 11
+      },
+      "mushroom": {
+        "train": 65,
+        "val": 14,
+        "test": 20
+      },
+      "musk": {
+        "train": 72,
+        "val": 16,
+        "test": 10
+      },
+      "musty": {
+        "train": 119,
+        "val": 33,
+        "test": 48
+      },
+      "natural": {
+        "train": 50,
+        "val": 14,
+        "test": 13
+      },
+      "nutty": {
+        "train": 249,
+        "val": 59,
+        "test": 58
+      },
+      "odorless": {
+        "train": 138,
+        "val": 33,
+        "test": 29
+      },
+      "oily": {
+        "train": 267,
+        "val": 54,
+        "test": 67
+      },
+      "onion": {
+        "train": 122,
+        "val": 27,
+        "test": 28
+      },
+      "orange": {
+        "train": 62,
+        "val": 19,
+        "test": 17
+      },
+      "orangeflower": {
+        "train": 21,
+        "val": 7,
+        "test": 5
+      },
+      "orris": {
+        "train": 44,
+        "val": 9,
+        "test": 6
+      },
+      "ozone": {
+        "train": 28,
+        "val": 3,
+        "test": 8
+      },
+      "peach": {
+        "train": 69,
+        "val": 16,
+        "test": 10
+      },
+      "pear": {
+        "train": 97,
+        "val": 15,
+        "test": 18
+      },
+      "phenolic": {
+        "train": 120,
+        "val": 26,
+        "test": 34
+      },
+      "pine": {
+        "train": 58,
+        "val": 9,
+        "test": 11
+      },
+      "pineapple": {
+        "train": 158,
+        "val": 23,
+        "test": 24
+      },
+      "plum": {
+        "train": 49,
+        "val": 6,
+        "test": 6
+      },
+      "popcorn": {
+        "train": 22,
+        "val": 8,
+        "test": 6
+      },
+      "potato": {
+        "train": 35,
+        "val": 9,
+        "test": 12
+      },
+      "powdery": {
+        "train": 111,
+        "val": 34,
+        "test": 22
+      },
+      "pungent": {
+        "train": 127,
+        "val": 32,
+        "test": 39
+      },
+      "radish": {
+        "train": 41,
+        "val": 8,
+        "test": 6
+      },
+      "raspberry": {
+        "train": 32,
+        "val": 9,
+        "test": 2
+      },
+      "ripe": {
+        "train": 61,
+        "val": 12,
+        "test": 14
+      },
+      "roasted": {
+        "train": 215,
+        "val": 42,
+        "test": 48
+      },
+      "rose": {
+        "train": 220,
+        "val": 57,
+        "test": 55
+      },
+      "rummy": {
+        "train": 62,
+        "val": 17,
+        "test": 10
+      },
+      "sandalwood": {
+        "train": 24,
+        "val": 7,
+        "test": 5
+      },
+      "savory": {
+        "train": 93,
+        "val": 12,
+        "test": 23
+      },
+      "sharp": {
+        "train": 71,
+        "val": 18,
+        "test": 15
+      },
+      "smoky": {
+        "train": 49,
+        "val": 12,
+        "test": 11
+      },
+      "soapy": {
+        "train": 35,
+        "val": 7,
+        "test": 8
+      },
+      "solvent": {
+        "train": 38,
+        "val": 7,
+        "test": 14
+      },
+      "sour": {
+        "train": 50,
+        "val": 12,
+        "test": 10
+      },
+      "spicy": {
+        "train": 328,
+        "val": 73,
+        "test": 63
+      },
+      "strawberry": {
+        "train": 32,
+        "val": 10,
+        "test": 7
+      },
+      "sulfurous": {
+        "train": 287,
+        "val": 55,
+        "test": 60
+      },
+      "sweaty": {
+        "train": 27,
+        "val": 9,
+        "test": 2
+      },
+      "sweet": {
+        "train": 985,
+        "val": 218,
+        "test": 226
+      },
+      "tea": {
+        "train": 36,
+        "val": 8,
+        "test": 12
+      },
+      "terpenic": {
+        "train": 36,
+        "val": 3,
+        "test": 10
+      },
+      "tobacco": {
+        "train": 72,
+        "val": 11,
+        "test": 19
+      },
+      "tomato": {
+        "train": 25,
+        "val": 6,
+        "test": 6
+      },
+      "tropical": {
+        "train": 278,
+        "val": 62,
+        "test": 46
+      },
+      "vanilla": {
+        "train": 79,
+        "val": 18,
+        "test": 14
+      },
+      "vegetable": {
+        "train": 204,
+        "val": 46,
+        "test": 37
+      },
+      "vetiver": {
+        "train": 28,
+        "val": 6,
+        "test": 4
+      },
+      "violet": {
+        "train": 53,
+        "val": 7,
+        "test": 6
+      },
+      "warm": {
+        "train": 72,
+        "val": 13,
+        "test": 11
+      },
+      "waxy": {
+        "train": 341,
+        "val": 83,
+        "test": 64
+      },
+      "weedy": {
+        "train": 32,
+        "val": 6,
+        "test": 6
+      },
+      "winey": {
+        "train": 159,
+        "val": 22,
+        "test": 40
+      },
+      "woody": {
+        "train": 490,
+        "val": 112,
+        "test": 77
+      }
+    }
+  },
+  "scaffold": {
+    "strategy": "scaffold",
+    "seed": 42,
+    "n_trials": 300,
+    "notes": [
+      "selected trial 132 of 300; label-coverage score 411"
+    ],
+    "n_train": 3488,
+    "n_val": 748,
+    "n_test": 747,
+    "n_groups": {
+      "train": 529,
+      "val": 98,
+      "test": 82
+    },
+    "group_overlap_counts": {
+      "train&val": 0,
+      "train&test": 0,
+      "val&test": 0
+    },
+    "test_molecules_whose_group_is_in_train": 0,
+    "test_molecules_whose_group_is_in_train_fraction": 0.0,
+    "val_molecules_whose_group_is_in_train": 0,
+    "test_molecules_with_identical_graph_in_train_(WL_hash)": 0,
+    "label_coverage_labels_with_>=1_positive": {
+      "train": 138,
+      "val": 137,
+      "test": 137
+    },
+    "labels_total": 138,
+    "labels_with_zero_test_positives": [
+      "sweaty"
+    ],
+    "labels_with_zero_val_positives": [
+      "clove"
+    ],
+    "labels_with_zero_train_positives": [],
+    "per_label_support": {
+      "alcoholic": {
+        "train": 45,
+        "val": 5,
+        "test": 55
+      },
+      "aldehydic": {
+        "train": 110,
+        "val": 23,
+        "test": 11
+      },
+      "alliaceous": {
+        "train": 60,
+        "val": 15,
+        "test": 51
+      },
+      "almond": {
+        "train": 79,
+        "val": 4,
+        "test": 4
+      },
+      "amber": {
+        "train": 67,
+        "val": 12,
+        "test": 22
+      },
+      "animal": {
+        "train": 87,
+        "val": 17,
+        "test": 20
+      },
+      "anisic": {
+        "train": 75,
+        "val": 5,
+        "test": 7
+      },
+      "apple": {
+        "train": 166,
+        "val": 100,
+        "test": 42
+      },
+      "apricot": {
+        "train": 47,
+        "val": 25,
+        "test": 6
+      },
+      "aromatic": {
+        "train": 62,
+        "val": 9,
+        "test": 5
+      },
+      "balsamic": {
+        "train": 239,
+        "val": 30,
+        "test": 29
+      },
+      "banana": {
+        "train": 61,
+        "val": 57,
+        "test": 10
+      },
+      "beefy": {
+        "train": 25,
+        "val": 4,
+        "test": 14
+      },
+      "bergamot": {
+        "train": 25,
+        "val": 4,
+        "test": 3
+      },
+      "berry": {
+        "train": 115,
+        "val": 28,
+        "test": 13
+      },
+      "bitter": {
+        "train": 54,
+        "val": 6,
+        "test": 4
+      },
+      "black currant": {
+        "train": 34,
+        "val": 2,
+        "test": 7
+      },
+      "brandy": {
+        "train": 18,
+        "val": 16,
+        "test": 8
+      },
+      "burnt": {
+        "train": 137,
+        "val": 14,
+        "test": 35
+      },
+      "buttery": {
+        "train": 100,
+        "val": 32,
+        "test": 7
+      },
+      "cabbage": {
+        "train": 30,
+        "val": 5,
+        "test": 11
+      },
+      "camphoreous": {
+        "train": 94,
+        "val": 20,
+        "test": 18
+      },
+      "caramellic": {
+        "train": 170,
+        "val": 22,
+        "test": 42
+      },
+      "cedar": {
+        "train": 32,
+        "val": 6,
+        "test": 11
+      },
+      "celery": {
+        "train": 31,
+        "val": 5,
+        "test": 6
+      },
+      "chamomile": {
+        "train": 26,
+        "val": 4,
+        "test": 1
+      },
+      "cheesy": {
+        "train": 123,
+        "val": 42,
+        "test": 22
+      },
+      "cherry": {
+        "train": 68,
+        "val": 12,
+        "test": 2
+      },
+      "chocolate": {
+        "train": 58,
+        "val": 4,
+        "test": 7
+      },
+      "cinnamon": {
+        "train": 52,
+        "val": 5,
+        "test": 9
+      },
+      "citrus": {
+        "train": 293,
+        "val": 53,
+        "test": 33
+      },
+      "clean": {
+        "train": 74,
+        "val": 16,
+        "test": 7
+      },
+      "clove": {
+        "train": 32,
+        "val": 0,
+        "test": 2
+      },
+      "cocoa": {
+        "train": 77,
+        "val": 9,
+        "test": 32
+      },
+      "coconut": {
+        "train": 59,
+        "val": 21,
+        "test": 11
+      },
+      "coffee": {
+        "train": 50,
+        "val": 15,
+        "test": 45
+      },
+      "cognac": {
+        "train": 28,
+        "val": 36,
+        "test": 48
+      },
+      "cooked": {
+        "train": 50,
+        "val": 14,
+        "test": 23
+      },
+      "cooling": {
+        "train": 53,
+        "val": 7,
+        "test": 21
+      },
+      "cortex": {
+        "train": 46,
+        "val": 3,
+        "test": 7
+      },
+      "coumarinic": {
+        "train": 47,
+        "val": 4,
+        "test": 9
+      },
+      "creamy": {
+        "train": 139,
+        "val": 37,
+        "test": 14
+      },
+      "cucumber": {
+        "train": 35,
+        "val": 8,
+        "test": 3
+      },
+      "dairy": {
+        "train": 94,
+        "val": 22,
+        "test": 7
+      },
+      "dry": {
+        "train": 126,
+        "val": 21,
+        "test": 19
+      },
+      "earthy": {
+        "train": 228,
+        "val": 52,
+        "test": 48
+      },
+      "ethereal": {
+        "train": 146,
+        "val": 63,
+        "test": 78
+      },
+      "fatty": {
+        "train": 395,
+        "val": 158,
+        "test": 45
+      },
+      "fermented": {
+        "train": 78,
+        "val": 24,
+        "test": 45
+      },
+      "fishy": {
+        "train": 59,
+        "val": 14,
+        "test": 5
+      },
+      "floral": {
+        "train": 880,
+        "val": 111,
+        "test": 109
+      },
+      "fresh": {
+        "train": 409,
+        "val": 73,
+        "test": 51
+      },
+      "fruit skin": {
+        "train": 40,
+        "val": 8,
+        "test": 4
+      },
+      "fruity": {
+        "train": 1296,
+        "val": 360,
+        "test": 246
+      },
+      "garlic": {
+        "train": 56,
+        "val": 19,
+        "test": 45
+      },
+      "gassy": {
+        "train": 27,
+        "val": 4,
+        "test": 4
+      },
+      "geranium": {
+        "train": 41,
+        "val": 12,
+        "test": 8
+      },
+      "grape": {
+        "train": 67,
+        "val": 14,
+        "test": 10
+      },
+      "grapefruit": {
+        "train": 59,
+        "val": 8,
+        "test": 7
+      },
+      "grassy": {
+        "train": 45,
+        "val": 14,
+        "test": 5
+      },
+      "green": {
+        "train": 994,
+        "val": 209,
+        "test": 243
+      },
+      "hawthorn": {
+        "train": 28,
+        "val": 2,
+        "test": 4
+      },
+      "hay": {
+        "train": 53,
+        "val": 9,
+        "test": 12
+      },
+      "hazelnut": {
+        "train": 41,
+        "val": 5,
+        "test": 6
+      },
+      "herbal": {
+        "train": 538,
+        "val": 130,
+        "test": 88
+      },
+      "honey": {
+        "train": 139,
+        "val": 12,
+        "test": 6
+      },
+      "hyacinth": {
+        "train": 54,
+        "val": 2,
+        "test": 2
+      },
+      "jasmin": {
+        "train": 92,
+        "val": 9,
+        "test": 2
+      },
+      "juicy": {
+        "train": 32,
+        "val": 17,
+        "test": 2
+      },
+      "ketonic": {
+        "train": 42,
+        "val": 3,
+        "test": 3
+      },
+      "lactonic": {
+        "train": 55,
+        "val": 8,
+        "test": 4
+      },
+      "lavender": {
+        "train": 36,
+        "val": 4,
+        "test": 4
+      },
+      "leafy": {
+        "train": 103,
+        "val": 15,
+        "test": 21
+      },
+      "leathery": {
+        "train": 35,
+        "val": 4,
+        "test": 15
+      },
+      "lemon": {
+        "train": 63,
+        "val": 11,
+        "test": 7
+      },
+      "lily": {
+        "train": 53,
+        "val": 7,
+        "test": 11
+      },
+      "malty": {
+        "train": 11,
+        "val": 3,
+        "test": 19
+      },
+      "meaty": {
+        "train": 159,
+        "val": 42,
+        "test": 98
+      },
+      "medicinal": {
+        "train": 63,
+        "val": 3,
+        "test": 5
+      },
+      "melon": {
+        "train": 109,
+        "val": 19,
+        "test": 4
+      },
+      "metallic": {
+        "train": 95,
+        "val": 12,
+        "test": 27
+      },
+      "milky": {
+        "train": 70,
+        "val": 11,
+        "test": 6
+      },
+      "mint": {
+        "train": 146,
+        "val": 21,
+        "test": 59
+      },
+      "muguet": {
+        "train": 41,
+        "val": 5,
+        "test": 10
+      },
+      "mushroom": {
+        "train": 76,
+        "val": 9,
+        "test": 14
+      },
+      "musk": {
+        "train": 71,
+        "val": 10,
+        "test": 17
+      },
+      "musty": {
+        "train": 142,
+        "val": 26,
+        "test": 32
+      },
+      "natural": {
+        "train": 61,
+        "val": 9,
+        "test": 7
+      },
+      "nutty": {
+        "train": 244,
+        "val": 39,
+        "test": 83
+      },
+      "odorless": {
+        "train": 153,
+        "val": 32,
+        "test": 15
+      },
+      "oily": {
+        "train": 233,
+        "val": 119,
+        "test": 36
+      },
+      "onion": {
+        "train": 86,
+        "val": 26,
+        "test": 65
+      },
+      "orange": {
+        "train": 76,
+        "val": 17,
+        "test": 5
+      },
+      "orangeflower": {
+        "train": 27,
+        "val": 3,
+        "test": 3
+      },
+      "orris": {
+        "train": 46,
+        "val": 10,
+        "test": 3
+      },
+      "ozone": {
+        "train": 31,
+        "val": 4,
+        "test": 4
+      },
+      "peach": {
+        "train": 71,
+        "val": 14,
+        "test": 10
+      },
+      "pear": {
+        "train": 82,
+        "val": 37,
+        "test": 11
+      },
+      "phenolic": {
+        "train": 158,
+        "val": 9,
+        "test": 13
+      },
+      "pine": {
+        "train": 47,
+        "val": 20,
+        "test": 11
+      },
+      "pineapple": {
+        "train": 113,
+        "val": 64,
+        "test": 28
+      },
+      "plum": {
+        "train": 45,
+        "val": 10,
+        "test": 6
+      },
+      "popcorn": {
+        "train": 30,
+        "val": 4,
+        "test": 2
+      },
+      "potato": {
+        "train": 46,
+        "val": 4,
+        "test": 6
+      },
+      "powdery": {
+        "train": 140,
+        "val": 14,
+        "test": 13
+      },
+      "pungent": {
+        "train": 141,
+        "val": 33,
+        "test": 24
+      },
+      "radish": {
+        "train": 42,
+        "val": 2,
+        "test": 11
+      },
+      "raspberry": {
+        "train": 30,
+        "val": 9,
+        "test": 4
+      },
+      "ripe": {
+        "train": 47,
+        "val": 28,
+        "test": 12
+      },
+      "roasted": {
+        "train": 190,
+        "val": 30,
+        "test": 85
+      },
+      "rose": {
+        "train": 259,
+        "val": 41,
+        "test": 32
+      },
+      "rummy": {
+        "train": 49,
+        "val": 30,
+        "test": 10
+      },
+      "sandalwood": {
+        "train": 26,
+        "val": 2,
+        "test": 8
+      },
+      "savory": {
+        "train": 70,
+        "val": 20,
+        "test": 38
+      },
+      "sharp": {
+        "train": 77,
+        "val": 24,
+        "test": 3
+      },
+      "smoky": {
+        "train": 60,
+        "val": 5,
+        "test": 7
+      },
+      "soapy": {
+        "train": 31,
+        "val": 16,
+        "test": 3
+      },
+      "solvent": {
+        "train": 47,
+        "val": 6,
+        "test": 6
+      },
+      "sour": {
+        "train": 39,
+        "val": 28,
+        "test": 5
+      },
+      "spicy": {
+        "train": 366,
+        "val": 48,
+        "test": 50
+      },
+      "strawberry": {
+        "train": 36,
+        "val": 9,
+        "test": 4
+      },
+      "sulfurous": {
+        "train": 207,
+        "val": 48,
+        "test": 147
+      },
+      "sweaty": {
+        "train": 23,
+        "val": 15,
+        "test": 0
+      },
+      "sweet": {
+        "train": 1047,
+        "val": 218,
+        "test": 164
+      },
+      "tea": {
+        "train": 38,
+        "val": 9,
+        "test": 9
+      },
+      "terpenic": {
+        "train": 40,
+        "val": 3,
+        "test": 6
+      },
+      "tobacco": {
+        "train": 72,
+        "val": 18,
+        "test": 12
+      },
+      "tomato": {
+        "train": 22,
+        "val": 4,
+        "test": 11
+      },
+      "tropical": {
+        "train": 249,
+        "val": 66,
+        "test": 71
+      },
+      "vanilla": {
+        "train": 103,
+        "val": 3,
+        "test": 5
+      },
+      "vegetable": {
+        "train": 168,
+        "val": 42,
+        "test": 77
+      },
+      "vetiver": {
+        "train": 28,
+        "val": 3,
+        "test": 7
+      },
+      "violet": {
+        "train": 55,
+        "val": 8,
+        "test": 3
+      },
+      "warm": {
+        "train": 80,
+        "val": 10,
+        "test": 6
+      },
+      "waxy": {
+        "train": 329,
+        "val": 123,
+        "test": 36
+      },
+      "weedy": {
+        "train": 36,
+        "val": 4,
+        "test": 4
+      },
+      "winey": {
+        "train": 129,
+        "val": 78,
+        "test": 14
+      },
+      "woody": {
+        "train": 496,
+        "val": 87,
+        "test": 96
+      }
+    }
+  },
+  "v1_random_85_15": {
+    "strategy": "v1_random_85_15",
+    "seed": 42,
+    "n_trials": 1,
+    "notes": [
+      "exact v1 protocol: sklearn train_test_split(test_size=0.15, random_state=42); no validation set"
+    ],
+    "n_train": 4235,
+    "n_val": 0,
+    "n_test": 748,
+    "n_groups": {
+      "train": 638,
+      "val": 0,
+      "test": 217
+    },
+    "group_overlap_counts": {
+      "train&val": 0,
+      "train&test": 146,
+      "val&test": 0
+    },
+    "test_molecules_whose_group_is_in_train": 675,
+    "test_molecules_whose_group_is_in_train_fraction": 0.9024,
+    "val_molecules_whose_group_is_in_train": 0,
+    "test_molecules_with_identical_graph_in_train_(WL_hash)": 0,
+    "label_coverage_labels_with_>=1_positive": {
+      "train": 138,
+      "val": 0,
+      "test": 138
+    },
+    "labels_total": 138,
+    "labels_with_zero_test_positives": [],
+    "labels_with_zero_val_positives": [
+      "alcoholic",
+      "aldehydic",
+      "alliaceous",
+      "almond",
+      "amber",
+      "animal",
+      "anisic",
+      "apple",
+      "apricot",
+      "aromatic",
+      "balsamic",
+      "banana",
+      "beefy",
+      "bergamot",
+      "berry",
+      "bitter",
+      "black currant",
+      "brandy",
+      "burnt",
+      "buttery",
+      "cabbage",
+      "camphoreous",
+      "caramellic",
+      "cedar",
+      "celery",
+      "chamomile",
+      "cheesy",
+      "cherry",
+      "chocolate",
+      "cinnamon",
+      "citrus",
+      "clean",
+      "clove",
+      "cocoa",
+      "coconut",
+      "coffee",
+      "cognac",
+      "cooked",
+      "cooling",
+      "cortex",
+      "coumarinic",
+      "creamy",
+      "cucumber",
+      "dairy",
+      "dry",
+      "earthy",
+      "ethereal",
+      "fatty",
+      "fermented",
+      "fishy",
+      "floral",
+      "fresh",
+      "fruit skin",
+      "fruity",
+      "garlic",
+      "gassy",
+      "geranium",
+      "grape",
+      "grapefruit",
+      "grassy",
+      "green",
+      "hawthorn",
+      "hay",
+      "hazelnut",
+      "herbal",
+      "honey",
+      "hyacinth",
+      "jasmin",
+      "juicy",
+      "ketonic",
+      "lactonic",
+      "lavender",
+      "leafy",
+      "leathery",
+      "lemon",
+      "lily",
+      "malty",
+      "meaty",
+      "medicinal",
+      "melon",
+      "metallic",
+      "milky",
+      "mint",
+      "muguet",
+      "mushroom",
+      "musk",
+      "musty",
+      "natural",
+      "nutty",
+      "odorless",
+      "oily",
+      "onion",
+      "orange",
+      "orangeflower",
+      "orris",
+      "ozone",
+      "peach",
+      "pear",
+      "phenolic",
+      "pine",
+      "pineapple",
+      "plum",
+      "popcorn",
+      "potato",
+      "powdery",
+      "pungent",
+      "radish",
+      "raspberry",
+      "ripe",
+      "roasted",
+      "rose",
+      "rummy",
+      "sandalwood",
+      "savory",
+      "sharp",
+      "smoky",
+      "soapy",
+      "solvent",
+      "sour",
+      "spicy",
+      "strawberry",
+      "sulfurous",
+      "sweaty",
+      "sweet",
+      "tea",
+      "terpenic",
+      "tobacco",
+      "tomato",
+      "tropical",
+      "vanilla",
+      "vegetable",
+      "vetiver",
+      "violet",
+      "warm",
+      "waxy",
+      "weedy",
+      "winey",
+      "woody"
+    ],
+    "labels_with_zero_train_positives": [],
+    "per_label_support": {
+      "alcoholic": {
+        "train": 87,
+        "val": 0,
+        "test": 18
+      },
+      "aldehydic": {
+        "train": 122,
+        "val": 0,
+        "test": 22
+      },
+      "alliaceous": {
+        "train": 107,
+        "val": 0,
+        "test": 19
+      },
+      "almond": {
+        "train": 77,
+        "val": 0,
+        "test": 10
+      },
+      "amber": {
+        "train": 87,
+        "val": 0,
+        "test": 14
+      },
+      "animal": {
+        "train": 108,
+        "val": 0,
+        "test": 16
+      },
+      "anisic": {
+        "train": 72,
+        "val": 0,
+        "test": 15
+      },
+      "apple": {
+        "train": 255,
+        "val": 0,
+        "test": 53
+      },
+      "apricot": {
+        "train": 68,
+        "val": 0,
+        "test": 10
+      },
+      "aromatic": {
+        "train": 65,
+        "val": 0,
+        "test": 11
+      },
+      "balsamic": {
+        "train": 244,
+        "val": 0,
+        "test": 54
+      },
+      "banana": {
+        "train": 111,
+        "val": 0,
+        "test": 17
+      },
+      "beefy": {
+        "train": 35,
+        "val": 0,
+        "test": 8
+      },
+      "bergamot": {
+        "train": 29,
+        "val": 0,
+        "test": 3
+      },
+      "berry": {
+        "train": 136,
+        "val": 0,
+        "test": 20
+      },
+      "bitter": {
+        "train": 53,
+        "val": 0,
+        "test": 11
+      },
+      "black currant": {
+        "train": 41,
+        "val": 0,
+        "test": 2
+      },
+      "brandy": {
+        "train": 41,
+        "val": 0,
+        "test": 1
+      },
+      "burnt": {
+        "train": 154,
+        "val": 0,
+        "test": 32
+      },
+      "buttery": {
+        "train": 116,
+        "val": 0,
+        "test": 23
+      },
+      "cabbage": {
+        "train": 41,
+        "val": 0,
+        "test": 5
+      },
+      "camphoreous": {
+        "train": 108,
+        "val": 0,
+        "test": 24
+      },
+      "caramellic": {
+        "train": 203,
+        "val": 0,
+        "test": 31
+      },
+      "cedar": {
+        "train": 40,
+        "val": 0,
+        "test": 9
+      },
+      "celery": {
+        "train": 38,
+        "val": 0,
+        "test": 4
+      },
+      "chamomile": {
+        "train": 27,
+        "val": 0,
+        "test": 4
+      },
+      "cheesy": {
+        "train": 161,
+        "val": 0,
+        "test": 26
+      },
+      "cherry": {
+        "train": 72,
+        "val": 0,
+        "test": 10
+      },
+      "chocolate": {
+        "train": 57,
+        "val": 0,
+        "test": 12
+      },
+      "cinnamon": {
+        "train": 51,
+        "val": 0,
+        "test": 15
+      },
+      "citrus": {
+        "train": 329,
+        "val": 0,
+        "test": 50
+      },
+      "clean": {
+        "train": 83,
+        "val": 0,
+        "test": 14
+      },
+      "clove": {
+        "train": 26,
+        "val": 0,
+        "test": 8
+      },
+      "cocoa": {
+        "train": 97,
+        "val": 0,
+        "test": 21
+      },
+      "coconut": {
+        "train": 83,
+        "val": 0,
+        "test": 8
+      },
+      "coffee": {
+        "train": 94,
+        "val": 0,
+        "test": 16
+      },
+      "cognac": {
+        "train": 94,
+        "val": 0,
+        "test": 18
+      },
+      "cooked": {
+        "train": 69,
+        "val": 0,
+        "test": 18
+      },
+      "cooling": {
+        "train": 67,
+        "val": 0,
+        "test": 14
+      },
+      "cortex": {
+        "train": 51,
+        "val": 0,
+        "test": 5
+      },
+      "coumarinic": {
+        "train": 52,
+        "val": 0,
+        "test": 8
+      },
+      "creamy": {
+        "train": 169,
+        "val": 0,
+        "test": 21
+      },
+      "cucumber": {
+        "train": 41,
+        "val": 0,
+        "test": 5
+      },
+      "dairy": {
+        "train": 101,
+        "val": 0,
+        "test": 22
+      },
+      "dry": {
+        "train": 138,
+        "val": 0,
+        "test": 28
+      },
+      "earthy": {
+        "train": 284,
+        "val": 0,
+        "test": 44
+      },
+      "ethereal": {
+        "train": 241,
+        "val": 0,
+        "test": 46
+      },
+      "fatty": {
+        "train": 515,
+        "val": 0,
+        "test": 83
+      },
+      "fermented": {
+        "train": 122,
+        "val": 0,
+        "test": 25
+      },
+      "fishy": {
+        "train": 64,
+        "val": 0,
+        "test": 14
+      },
+      "floral": {
+        "train": 930,
+        "val": 0,
+        "test": 170
+      },
+      "fresh": {
+        "train": 455,
+        "val": 0,
+        "test": 78
+      },
+      "fruit skin": {
+        "train": 41,
+        "val": 0,
+        "test": 11
+      },
+      "fruity": {
+        "train": 1628,
+        "val": 0,
+        "test": 274
+      },
+      "garlic": {
+        "train": 97,
+        "val": 0,
+        "test": 23
+      },
+      "gassy": {
+        "train": 27,
+        "val": 0,
+        "test": 8
+      },
+      "geranium": {
+        "train": 49,
+        "val": 0,
+        "test": 12
+      },
+      "grape": {
+        "train": 81,
+        "val": 0,
+        "test": 10
+      },
+      "grapefruit": {
+        "train": 64,
+        "val": 0,
+        "test": 10
+      },
+      "grassy": {
+        "train": 57,
+        "val": 0,
+        "test": 7
+      },
+      "green": {
+        "train": 1229,
+        "val": 0,
+        "test": 217
+      },
+      "hawthorn": {
+        "train": 31,
+        "val": 0,
+        "test": 3
+      },
+      "hay": {
+        "train": 59,
+        "val": 0,
+        "test": 15
+      },
+      "hazelnut": {
+        "train": 45,
+        "val": 0,
+        "test": 7
+      },
+      "herbal": {
+        "train": 647,
+        "val": 0,
+        "test": 109
+      },
+      "honey": {
+        "train": 136,
+        "val": 0,
+        "test": 21
+      },
+      "hyacinth": {
+        "train": 47,
+        "val": 0,
+        "test": 11
+      },
+      "jasmin": {
+        "train": 91,
+        "val": 0,
+        "test": 12
+      },
+      "juicy": {
+        "train": 46,
+        "val": 0,
+        "test": 5
+      },
+      "ketonic": {
+        "train": 42,
+        "val": 0,
+        "test": 6
+      },
+      "lactonic": {
+        "train": 60,
+        "val": 0,
+        "test": 7
+      },
+      "lavender": {
+        "train": 36,
+        "val": 0,
+        "test": 8
+      },
+      "leafy": {
+        "train": 118,
+        "val": 0,
+        "test": 21
+      },
+      "leathery": {
+        "train": 44,
+        "val": 0,
+        "test": 10
+      },
+      "lemon": {
+        "train": 68,
+        "val": 0,
+        "test": 13
+      },
+      "lily": {
+        "train": 57,
+        "val": 0,
+        "test": 14
+      },
+      "malty": {
+        "train": 25,
+        "val": 0,
+        "test": 8
+      },
+      "meaty": {
+        "train": 256,
+        "val": 0,
+        "test": 43
+      },
+      "medicinal": {
+        "train": 56,
+        "val": 0,
+        "test": 15
+      },
+      "melon": {
+        "train": 113,
+        "val": 0,
+        "test": 19
+      },
+      "metallic": {
+        "train": 112,
+        "val": 0,
+        "test": 22
+      },
+      "milky": {
+        "train": 64,
+        "val": 0,
+        "test": 23
+      },
+      "mint": {
+        "train": 190,
+        "val": 0,
+        "test": 36
+      },
+      "muguet": {
+        "train": 49,
+        "val": 0,
+        "test": 7
+      },
+      "mushroom": {
+        "train": 83,
+        "val": 0,
+        "test": 16
+      },
+      "musk": {
+        "train": 83,
+        "val": 0,
+        "test": 15
+      },
+      "musty": {
+        "train": 165,
+        "val": 0,
+        "test": 35
+      },
+      "natural": {
+        "train": 67,
+        "val": 0,
+        "test": 10
+      },
+      "nutty": {
+        "train": 316,
+        "val": 0,
+        "test": 50
+      },
+      "odorless": {
+        "train": 177,
+        "val": 0,
+        "test": 23
+      },
+      "oily": {
+        "train": 335,
+        "val": 0,
+        "test": 53
+      },
+      "onion": {
+        "train": 151,
+        "val": 0,
+        "test": 26
+      },
+      "orange": {
+        "train": 82,
+        "val": 0,
+        "test": 16
+      },
+      "orangeflower": {
+        "train": 23,
+        "val": 0,
+        "test": 10
+      },
+      "orris": {
+        "train": 49,
+        "val": 0,
+        "test": 10
+      },
+      "ozone": {
+        "train": 35,
+        "val": 0,
+        "test": 4
+      },
+      "peach": {
+        "train": 79,
+        "val": 0,
+        "test": 16
+      },
+      "pear": {
+        "train": 108,
+        "val": 0,
+        "test": 22
+      },
+      "phenolic": {
+        "train": 152,
+        "val": 0,
+        "test": 28
+      },
+      "pine": {
+        "train": 61,
+        "val": 0,
+        "test": 17
+      },
+      "pineapple": {
+        "train": 170,
+        "val": 0,
+        "test": 35
+      },
+      "plum": {
+        "train": 51,
+        "val": 0,
+        "test": 10
+      },
+      "popcorn": {
+        "train": 30,
+        "val": 0,
+        "test": 6
+      },
+      "potato": {
+        "train": 43,
+        "val": 0,
+        "test": 13
+      },
+      "powdery": {
+        "train": 138,
+        "val": 0,
+        "test": 29
+      },
+      "pungent": {
+        "train": 170,
+        "val": 0,
+        "test": 28
+      },
+      "radish": {
+        "train": 49,
+        "val": 0,
+        "test": 6
+      },
+      "raspberry": {
+        "train": 34,
+        "val": 0,
+        "test": 9
+      },
+      "ripe": {
+        "train": 75,
+        "val": 0,
+        "test": 12
+      },
+      "roasted": {
+        "train": 261,
+        "val": 0,
+        "test": 44
+      },
+      "rose": {
+        "train": 272,
+        "val": 0,
+        "test": 60
+      },
+      "rummy": {
+        "train": 78,
+        "val": 0,
+        "test": 11
+      },
+      "sandalwood": {
+        "train": 28,
+        "val": 0,
+        "test": 8
+      },
+      "savory": {
+        "train": 105,
+        "val": 0,
+        "test": 23
+      },
+      "sharp": {
+        "train": 87,
+        "val": 0,
+        "test": 17
+      },
+      "smoky": {
+        "train": 59,
+        "val": 0,
+        "test": 13
+      },
+      "soapy": {
+        "train": 45,
+        "val": 0,
+        "test": 5
+      },
+      "solvent": {
+        "train": 48,
+        "val": 0,
+        "test": 11
+      },
+      "sour": {
+        "train": 62,
+        "val": 0,
+        "test": 10
+      },
+      "spicy": {
+        "train": 384,
+        "val": 0,
+        "test": 80
+      },
+      "strawberry": {
+        "train": 40,
+        "val": 0,
+        "test": 9
+      },
+      "sulfurous": {
+        "train": 354,
+        "val": 0,
+        "test": 48
+      },
+      "sweaty": {
+        "train": 33,
+        "val": 0,
+        "test": 5
+      },
+      "sweet": {
+        "train": 1194,
+        "val": 0,
+        "test": 235
+      },
+      "tea": {
+        "train": 47,
+        "val": 0,
+        "test": 9
+      },
+      "terpenic": {
+        "train": 40,
+        "val": 0,
+        "test": 9
+      },
+      "tobacco": {
+        "train": 87,
+        "val": 0,
+        "test": 15
+      },
+      "tomato": {
+        "train": 30,
+        "val": 0,
+        "test": 7
+      },
+      "tropical": {
+        "train": 338,
+        "val": 0,
+        "test": 48
+      },
+      "vanilla": {
+        "train": 93,
+        "val": 0,
+        "test": 18
+      },
+      "vegetable": {
+        "train": 247,
+        "val": 0,
+        "test": 40
+      },
+      "vetiver": {
+        "train": 30,
+        "val": 0,
+        "test": 8
+      },
+      "violet": {
+        "train": 55,
+        "val": 0,
+        "test": 11
+      },
+      "warm": {
+        "train": 85,
+        "val": 0,
+        "test": 11
+      },
+      "waxy": {
+        "train": 429,
+        "val": 0,
+        "test": 59
+      },
+      "weedy": {
+        "train": 39,
+        "val": 0,
+        "test": 5
+      },
+      "winey": {
+        "train": 189,
+        "val": 0,
+        "test": 32
+      },
+      "woody": {
+        "train": 569,
+        "val": 0,
+        "test": 110
+      }
+    }
+  }
+}

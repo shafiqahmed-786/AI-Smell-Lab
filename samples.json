@@ -1,0 +1,210 @@
+{
+  "note": "Weights are illustrative relative contributions, not experimentally measured compositions.",
+  "samples": [
+    {
+      "description": "Roasted coffee aroma \u2014 smoky, roasted, nutty and bitter-sweet notes from Maillard/roast chemistry.",
+      "emoji": "\u2615",
+      "molecules": [
+        {
+          "name": "2-Furfurylthiol",
+          "smiles": "SCc1ccco1",
+          "source": "Documented key coffee aroma compound (roasty, sulfurous).",
+          "weight": 0.25
+        },
+        {
+          "name": "Furfural",
+          "smiles": "O=Cc1ccco1",
+          "source": "Documented coffee volatile; sweet, woody, almond-like.",
+          "weight": 0.2
+        },
+        {
+          "name": "2,5-Dimethylpyrazine",
+          "smiles": "Cc1cnc(C)cn1",
+          "source": "Documented roast pyrazine; nutty, roasted.",
+          "weight": 0.2
+        },
+        {
+          "name": "Guaiacol",
+          "smiles": "COc1ccccc1O",
+          "source": "Documented roast/smoky phenol in coffee.",
+          "weight": 0.2
+        },
+        {
+          "name": "2-Ethyl-3,5-dimethylpyrazine",
+          "smiles": "CCc1nc(C)c(C)nc1",
+          "source": "Documented coffee pyrazine; earthy, roasted.",
+          "weight": 0.15
+        }
+      ],
+      "name": "Coffee"
+    },
+    {
+      "description": "Warm, sweet, creamy vanilla \u2014 dominated by vanillin.",
+      "emoji": "\ud83c\udf66",
+      "molecules": [
+        {
+          "name": "Vanillin",
+          "smiles": "COc1cc(C=O)ccc1O",
+          "source": "Principal vanilla aroma compound.",
+          "weight": 0.55
+        },
+        {
+          "name": "Ethyl vanillin",
+          "smiles": "CCOc1cc(C=O)ccc1O",
+          "source": "Vanilla flavour compound, stronger than vanillin.",
+          "weight": 0.2
+        },
+        {
+          "name": "Vanillic acid",
+          "smiles": "COc1cc(C(=O)O)ccc1O",
+          "source": "Vanilla bean constituent.",
+          "weight": 0.15
+        },
+        {
+          "name": "Guaiacol",
+          "smiles": "COc1ccccc1O",
+          "source": "Minor smoky-sweet vanilla-bean phenol.",
+          "weight": 0.1
+        }
+      ],
+      "name": "Vanilla"
+    },
+    {
+      "description": "Cool, fresh, herbal mint \u2014 menthol and mint ketones with a eucalyptus lift.",
+      "emoji": "\ud83c\udf3f",
+      "molecules": [
+        {
+          "name": "Menthol",
+          "smiles": "CC(C)C1CCC(C)CC1O",
+          "source": "Principal mint cooling compound.",
+          "weight": 0.45
+        },
+        {
+          "name": "Menthone",
+          "smiles": "CC(C)C1CCC(C)CC1=O",
+          "source": "Documented mint ketone.",
+          "weight": 0.25
+        },
+        {
+          "name": "1,8-Cineole (Eucalyptol)",
+          "smiles": "CC1(C)OC2(C)CCC1CC2",
+          "source": "Documented fresh/camphoreous mint volatile.",
+          "weight": 0.15
+        },
+        {
+          "name": "Pulegone",
+          "smiles": "CC1CCC(=C(C)C)C(=O)C1",
+          "source": "Documented mint-family ketone.",
+          "weight": 0.15
+        }
+      ],
+      "name": "Mint"
+    },
+    {
+      "description": "Bright citrus lemon \u2014 limonene and citral aldehydes.",
+      "emoji": "\ud83c\udf4b",
+      "molecules": [
+        {
+          "name": "Limonene",
+          "smiles": "CC1=CCC(CC1)C(=C)C",
+          "source": "Principal citrus terpene.",
+          "weight": 0.4
+        },
+        {
+          "name": "Citral (Geranial)",
+          "smiles": "CC(C)=CCC/C(C)=C/C=O",
+          "source": "Documented lemon aldehyde (trans isomer).",
+          "weight": 0.25
+        },
+        {
+          "name": "Neral",
+          "smiles": "CC(C)=CCC/C(C)=C\\C=O",
+          "source": "Documented lemon aldehyde (cis isomer of citral).",
+          "weight": 0.15
+        },
+        {
+          "name": "Linalool",
+          "smiles": "CC(C)=CCCC(C)(O)C=C",
+          "source": "Documented citrus/floral alcohol.",
+          "weight": 0.1
+        },
+        {
+          "name": "beta-Pinene",
+          "smiles": "CC1(C)C2CCC(=C)C2C1",
+          "source": "Documented citrus/pine terpene.",
+          "weight": 0.1
+        }
+      ],
+      "name": "Lemon"
+    },
+    {
+      "description": "Sweet, fruity banana \u2014 isoamyl esters dominate ripe-banana aroma.",
+      "emoji": "\ud83c\udf4c",
+      "molecules": [
+        {
+          "name": "Isoamyl acetate",
+          "smiles": "CC(C)CCOC(C)=O",
+          "source": "Principal ripe-banana aroma ester.",
+          "weight": 0.55
+        },
+        {
+          "name": "Isoamyl alcohol",
+          "smiles": "CC(C)CCO",
+          "source": "Documented banana volatile.",
+          "weight": 0.2
+        },
+        {
+          "name": "Ethyl butyrate",
+          "smiles": "CCCC(=O)OCC",
+          "source": "Documented fruity banana/pineapple ester.",
+          "weight": 0.15
+        },
+        {
+          "name": "Hexyl acetate",
+          "smiles": "CCCCCCOC(C)=O",
+          "source": "Documented fruity ester in banana.",
+          "weight": 0.1
+        }
+      ],
+      "name": "Banana"
+    },
+    {
+      "description": "Smoky, phenolic wood smoke \u2014 guaiacol and syringol from lignin pyrolysis.",
+      "emoji": "\ud83d\udd25",
+      "molecules": [
+        {
+          "name": "Guaiacol",
+          "smiles": "COc1ccccc1O",
+          "source": "Principal smoky phenol from lignin.",
+          "weight": 0.35
+        },
+        {
+          "name": "Syringol",
+          "smiles": "COc1cc(OC)ccc1O",
+          "source": "Documented wood-smoke phenol.",
+          "weight": 0.3
+        },
+        {
+          "name": "o-Cresol",
+          "smiles": "Cc1ccccc1O",
+          "source": "Documented smoke phenol.",
+          "weight": 0.15
+        },
+        {
+          "name": "4-Ethylguaiacol",
+          "smiles": "CCc1ccc(O)c(OC)c1",
+          "source": "Documented smoky/spicy phenol.",
+          "weight": 0.1
+        },
+        {
+          "name": "Phenol",
+          "smiles": "Oc1ccccc1",
+          "source": "Documented smoke phenol.",
+          "weight": 0.1
+        }
+      ],
+      "name": "Wood Smoke"
+    }
+  ],
+  "version": "1.0.0"
+}

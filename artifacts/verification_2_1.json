@@ -1,0 +1,36 @@
+{
+  "py_core": {
+    "passed": 128,
+    "failed": 0,
+    "skipped": 1
+  },
+  "py_api": {
+    "passed": 25,
+    "failed": 0,
+    "skipped": 1
+  },
+  "unit": {
+    "passed": 13,
+    "failed": 0,
+    "skipped": 0
+  },
+  "e2e": {
+    "passed": 31,
+    "failed": 0,
+    "skipped": 0
+  },
+  "typecheck": {
+    "ok": true,
+    "output": ""
+  },
+  "lint": {
+    "ok": true,
+    "output": "jsx-text lint ok (32 files)\n"
+  },
+  "environment": {
+    "node": "v22.23.5",
+    "chromium": "157.0",
+    "python": "3.12.3"
+  },
+  "recorded_utc": "2026-11-28 18:11 UTC"
+}

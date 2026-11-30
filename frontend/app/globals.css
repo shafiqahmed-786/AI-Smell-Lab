@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ── Design tokens ────────────────────────────────────────────────────────────
+   Light is the default. Dark is a designed palette (not an inversion): the accent
+   moves from forest to a lighter sage so it keeps contrast on graphite surfaces. */
+:root {
+  --bg: #f7f7f2; --surface: #ffffff; --surface-2: #f0f0e8;
+  --ink: #202522; --ink-2: #5a635c; --ink-3: #8b928c;
+  --rule: #e5e7df; --rule-strong: #d1d5c9;
+  --accent: #315b49; --accent-solid: #315b49; --on-accent: #ffffff; --accent-soft: #e6ece4;
+  --citrus: #d5a34d; --citrus-ink: #85600f; --coral: #bf6a52; --sage: #8a9c86; --slate: #5d6b7a; --olive: #7b8450;
+  --warn-bg: #fbf4e2; --err-bg: #f9ebe6; --err-ink: #9b3f29;
+  --c1: #315b49; --c2: #d5a34d; --c3: #5d6b7a; --c4: #bf6a52; --c5: #8a9c86; --c6: #7b8450;
+  --shadow: 0 1px 0 rgba(32, 37, 34, 0.04), 0 8px 24px -12px rgba(32, 37, 34, 0.18);
+}
+[data-theme="dark"] {
+  --bg: #151917; --surface: #1c231f; --surface-2: #242d27;
+  --ink: #f0f2ec; --ink-2: #a6b0a7; --ink-3: #78827a;
+  --rule: #2a332e; --rule-strong: #3a453e;
+  --accent: #93c4aa; --accent-solid: #93c4aa; --on-accent: #10201a; --accent-soft: #22302a;
+  --citrus: #e0b462; --citrus-ink: #e3b765; --coral: #e28d75; --sage: #9db09a; --slate: #8fa1b3; --olive: #a5ad76;
+  --warn-bg: #2b2618; --err-bg: #2f211d; --err-ink: #f0a691;
+  --c1: #93c4aa; --c2: #e0b462; --c3: #8fa1b3; --c4: #e28d75; --c5: #9db09a; --c6: #a5ad76;
+  --shadow: 0 1px 0 rgba(0, 0, 0, 0.3), 0 10px 28px -14px rgba(0, 0, 0, 0.7);
+}
+
+@theme inline {
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-surface2: var(--surface-2);
+  --color-ink: var(--ink); --color-ink2: var(--ink-2); --color-ink3: var(--ink-3);
+  --color-rule: var(--rule); --color-rule2: var(--rule-strong);
+  --color-accent: var(--accent); --color-accent-solid: var(--accent-solid); --color-on-accent: var(--on-accent); --color-accent-soft: var(--accent-soft);
+  --color-citrus: var(--citrus); --color-citrus-ink: var(--citrus-ink); --color-coral: var(--coral); --color-sage: var(--sage); --color-slate: var(--slate);
+  --color-warn-bg: var(--warn-bg); --color-err-bg: var(--err-bg); --color-err-ink: var(--err-ink);
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", Inter, system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --font-mono: "Cascadia Mono", "SF Mono", ui-monospace, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+html { background: var(--bg); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body { font-family: var(--font-sans); font-size: 14.5px; line-height: 1.55; background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; transition: background-color .25s ease, color .25s ease; }
+::selection { background: var(--accent-soft); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+a { color: inherit; }
+code, kbd, samp, .mono { font-family: var(--font-mono); font-size: 0.92em; }
+.num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
+.eyebrow { font-family: var(--font-mono); font-size: 11px; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-2); }
+.display { font-family: var(--font-serif); letter-spacing: -0.01em; }
+.measure { max-width: 66ch; }
+/* grid/flex children must be allowed to shrink below their content width, or wide children (tables, canvases) blow the layout out */
+.grid > *, .flex > * { min-width: 0; }
+.scroll-x { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.rule-top { border-top: 1px solid var(--rule); }
+.skeleton { background: linear-gradient(90deg, var(--surface-2), var(--rule), var(--surface-2)); background-size: 200% 100%; animation: shimmer 1.6s linear infinite; border-radius: 4px; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise .32s ease both; }
+dialog::backdrop { background: rgba(10, 14, 12, 0.5); }
+input[type="range"] { accent-color: var(--accent-solid); height: 20px; }
+input[type="checkbox"], input[type="radio"] { accent-color: var(--accent-solid); }
+::-webkit-scrollbar { height: 10px; width: 10px; } ::-webkit-scrollbar-thumb { background: var(--rule-strong); border-radius: 8px; border: 2px solid var(--bg); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}

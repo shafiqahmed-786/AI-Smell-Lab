@@ -1,0 +1,7 @@
+-r requirements.txt
+# HTTP layer. NOT installable in the authoring sandbox (no network): these ranges are compatibility targets, not tested pins.
+fastapi>=0.110,<1
+uvicorn>=0.29,<1
+python-multipart>=0.0.9      # required by FastAPI for the CSV upload endpoint
+pydantic>=2.6,<3
+# optional: pyserial>=3.5 (hardware acquisition), rdkit (structure drawing)

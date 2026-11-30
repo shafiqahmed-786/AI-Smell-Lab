@@ -1,0 +1,68 @@
+{
+  "created_utc": "2026-11-19T06:37:13+00:00",
+  "python": "3.12.3",
+  "platform": "Linux-6.18.44-fc-v653-x86_64-with-glibc2.39",
+  "libraries": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "streamlit": null,
+    "rdkit": null,
+    "pyserial": null,
+    "plotly": null
+  },
+  "task": "electronic-nose simulation experiments (SIMULATED data only)",
+  "seeds": {
+    "train_randomized": 1001,
+    "train_narrow": 1002,
+    "val": 2001,
+    "scenario_base": 3000,
+    "model": 42
+  },
+  "simulator": {
+    "simulator_version": "2.0.0",
+    "n_channels": 8,
+    "config": {
+      "humidity_range": [
+        20.0,
+        80.0
+      ],
+      "conc_range": [
+        0.6,
+        1.6
+      ],
+      "ratio_sigma": 0.3,
+      "noise_sigma_range": [
+        0.03,
+        0.08
+      ],
+      "gain_sigma": 0.05,
+      "baseline_sigma": 0.02,
+      "background_sigma": 0.03,
+      "drift_scale": 0.02,
+      "drift_time_range": [
+        0.0,
+        0.5
+      ],
+      "n_sniffs": 1,
+      "humidity_meas_sigma": 1.5
+    },
+    "limitation": "Simulation with ASSUMED nuisance parameters; not a physical model of a BME688 or any validated sensor."
+  },
+  "samples_json_sha256": "32951a0ec32b9ae5fe1007aeec23a73d2b4fd24e78518ae5b18384a7be5c678d",
+  "selected": {
+    "classifier": "svm_rbf",
+    "uses_humidity_reading": false,
+    "regime": "randomized",
+    "selection_rule": "highest validation macro-F1 (randomized regime, standard conditions)"
+  },
+  "bundle": {
+    "path": "models/nose_v2/bundle.joblib",
+    "sha256": "c5d903188a52ec35bf0e4f285057bb272735c3c4da666afbff509676a8a6000e",
+    "bytes": 154477
+  },
+  "methodology": "train/val/test streams are independent RNG streams; thresholds from validation in-distribution quantiles"
+}

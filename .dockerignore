@@ -1,0 +1,11 @@
+.git
+.venv
+__pycache__
+legacy
+logs
+runs
+recordings
+frontend/node_modules
+frontend/.next
+frontend/dist
+docs/screenshots

@@ -1,0 +1,16 @@
+{
+  "model_type": "OpenPOM-dataset-based baseline (Morgan fingerprint + LogisticRegression)",
+  "n_train": 4235,
+  "n_test": 748,
+  "n_labels": 138,
+  "labels_with_both_classes_in_test": 138,
+  "roc_auc_macro": 0.8284,
+  "roc_auc_micro": 0.8875,
+  "pr_auc_macro_subsampled": 0.2939,
+  "precision_macro_at_threshold_0": 0.2157,
+  "recall_macro_at_threshold_0": 0.4347,
+  "train_time_seconds": 19.7,
+  "inference_time_seconds_test_set": 1.35,
+  "random_seed": 42,
+  "note": "Scores are decision-function scores, NOT calibrated probabilities. ROC-AUC 0.83 from the OpenPOM paper is for the original MPNN, not this baseline \u2014 do not compare directly."
+}

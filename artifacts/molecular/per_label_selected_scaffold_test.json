@@ -1,0 +1,1244 @@
+[
+  {
+    "label": "alcoholic",
+    "support_pos": 55,
+    "support_neg": 692,
+    "roc_auc": 0.9160667367314766,
+    "average_precision": 0.3353168584062519,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "aldehydic",
+    "support_pos": 11,
+    "support_neg": 736,
+    "roc_auc": 0.9318181818181818,
+    "average_precision": 0.2537387481100578,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "alliaceous",
+    "support_pos": 51,
+    "support_neg": 696,
+    "roc_auc": 0.9288652242506198,
+    "average_precision": 0.459710853393133,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "almond",
+    "support_pos": 4,
+    "support_neg": 743,
+    "roc_auc": 0.9791386271870794,
+    "average_precision": 0.3833333333333333,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "amber",
+    "support_pos": 22,
+    "support_neg": 725,
+    "roc_auc": 0.926269592476489,
+    "average_precision": 0.3779056164296406,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "animal",
+    "support_pos": 20,
+    "support_neg": 727,
+    "roc_auc": 0.8491746905089409,
+    "average_precision": 0.3306374189353679,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "anisic",
+    "support_pos": 7,
+    "support_neg": 740,
+    "roc_auc": 0.9239382239382239,
+    "average_precision": 0.43295447320814473,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "apple",
+    "support_pos": 42,
+    "support_neg": 705,
+    "roc_auc": 0.7408645727794664,
+    "average_precision": 0.11838969945298716,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "apricot",
+    "support_pos": 6,
+    "support_neg": 741,
+    "roc_auc": 0.8157894736842105,
+    "average_precision": 0.029679025413646497,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "aromatic",
+    "support_pos": 5,
+    "support_neg": 742,
+    "roc_auc": 0.8126684636118598,
+    "average_precision": 0.040457779080899356,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "balsamic",
+    "support_pos": 29,
+    "support_neg": 718,
+    "roc_auc": 0.8063106329843435,
+    "average_precision": 0.2450428280690629,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "banana",
+    "support_pos": 10,
+    "support_neg": 737,
+    "roc_auc": 0.8507462686567164,
+    "average_precision": 0.45128067111289843,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "beefy",
+    "support_pos": 14,
+    "support_neg": 733,
+    "roc_auc": 0.9386084583901774,
+    "average_precision": 0.33363063403088034,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "bergamot",
+    "support_pos": 3,
+    "support_neg": 744,
+    "roc_auc": 0.9767025089605734,
+    "average_precision": 0.1510822510822511,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "berry",
+    "support_pos": 13,
+    "support_neg": 734,
+    "roc_auc": 0.73045483127227,
+    "average_precision": 0.06577368414755548,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "bitter",
+    "support_pos": 4,
+    "support_neg": 743,
+    "roc_auc": 0.6460296096904441,
+    "average_precision": 0.00918739174115955,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "black currant",
+    "support_pos": 7,
+    "support_neg": 740,
+    "roc_auc": 0.9333976833976834,
+    "average_precision": 0.09320391456245797,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "brandy",
+    "support_pos": 8,
+    "support_neg": 739,
+    "roc_auc": 0.6568843031123139,
+    "average_precision": 0.01856813610118425,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "burnt",
+    "support_pos": 35,
+    "support_neg": 712,
+    "roc_auc": 0.8607544141252006,
+    "average_precision": 0.20128024733368585,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "buttery",
+    "support_pos": 7,
+    "support_neg": 740,
+    "roc_auc": 0.6517374517374518,
+    "average_precision": 0.01917293751427862,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "cabbage",
+    "support_pos": 11,
+    "support_neg": 736,
+    "roc_auc": 0.9056324110671937,
+    "average_precision": 0.11387286527387293,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "camphoreous",
+    "support_pos": 18,
+    "support_neg": 729,
+    "roc_auc": 0.9263831732967536,
+    "average_precision": 0.2462019544695738,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "caramellic",
+    "support_pos": 42,
+    "support_neg": 705,
+    "roc_auc": 0.86258020938872,
+    "average_precision": 0.31178218686602976,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "cedar",
+    "support_pos": 11,
+    "support_neg": 736,
+    "roc_auc": 0.954792490118577,
+    "average_precision": 0.28570056588118775,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "celery",
+    "support_pos": 6,
+    "support_neg": 741,
+    "roc_auc": 0.8272604588394062,
+    "average_precision": 0.2489412837000556,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "chamomile",
+    "support_pos": 1,
+    "support_neg": 746,
+    "roc_auc": 0.561662198391421,
+    "average_precision": 0.003048780487804878,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "cheesy",
+    "support_pos": 22,
+    "support_neg": 725,
+    "roc_auc": 0.8341065830721003,
+    "average_precision": 0.30949327241889035,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "cherry",
+    "support_pos": 2,
+    "support_neg": 745,
+    "roc_auc": 0.8651006711409396,
+    "average_precision": 0.034759358288770054,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "chocolate",
+    "support_pos": 7,
+    "support_neg": 740,
+    "roc_auc": 0.7743243243243243,
+    "average_precision": 0.04581774906919342,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "cinnamon",
+    "support_pos": 9,
+    "support_neg": 738,
+    "roc_auc": 0.8973200843119542,
+    "average_precision": 0.5522787648523573,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "citrus",
+    "support_pos": 33,
+    "support_neg": 714,
+    "roc_auc": 0.8473813767931415,
+    "average_precision": 0.18934975071067944,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "clean",
+    "support_pos": 7,
+    "support_neg": 740,
+    "roc_auc": 0.9015444015444015,
+    "average_precision": 0.2376138627259226,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "clove",
+    "support_pos": 2,
+    "support_neg": 745,
+    "roc_auc": 0.6530201342281879,
+    "average_precision": 0.07337788916736285,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "cocoa",
+    "support_pos": 32,
+    "support_neg": 715,
+    "roc_auc": 0.7222027972027972,
+    "average_precision": 0.12747832565778144,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "coconut",
+    "support_pos": 11,
+    "support_neg": 736,
+    "roc_auc": 0.8355978260869565,
+    "average_precision": 0.29570911421760304,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "coffee",
+    "support_pos": 45,
+    "support_neg": 702,
+    "roc_auc": 0.9192465970243748,
+    "average_precision": 0.3524187856001407,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "cognac",
+    "support_pos": 48,
+    "support_neg": 699,
+    "roc_auc": 0.8166130185979972,
+    "average_precision": 0.1830398010555674,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "cooked",
+    "support_pos": 23,
+    "support_neg": 724,
+    "roc_auc": 0.8683041076147009,
+    "average_precision": 0.223846429102457,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "cooling",
+    "support_pos": 21,
+    "support_neg": 726,
+    "roc_auc": 0.8804932441296077,
+    "average_precision": 0.19415513989810368,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "cortex",
+    "support_pos": 7,
+    "support_neg": 740,
+    "roc_auc": 0.8445945945945946,
+    "average_precision": 0.2300522121336424,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "coumarinic",
+    "support_pos": 9,
+    "support_neg": 738,
+    "roc_auc": 0.967479674796748,
+    "average_precision": 0.5178404838870659,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "creamy",
+    "support_pos": 14,
+    "support_neg": 733,
+    "roc_auc": 0.5624634574157085,
+    "average_precision": 0.16728246766513444,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "cucumber",
+    "support_pos": 3,
+    "support_neg": 744,
+    "roc_auc": 0.58915770609319,
+    "average_precision": 0.0062362560580382365,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "dairy",
+    "support_pos": 7,
+    "support_neg": 740,
+    "roc_auc": 0.8420849420849421,
+    "average_precision": 0.06142938275912158,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "dry",
+    "support_pos": 19,
+    "support_neg": 728,
+    "roc_auc": 0.8101503759398496,
+    "average_precision": 0.1798496613577401,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "earthy",
+    "support_pos": 48,
+    "support_neg": 699,
+    "roc_auc": 0.7297925608011445,
+    "average_precision": 0.18063313411713022,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "ethereal",
+    "support_pos": 78,
+    "support_neg": 669,
+    "roc_auc": 0.8944655245103675,
+    "average_precision": 0.5752756686468132,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "fatty",
+    "support_pos": 45,
+    "support_neg": 702,
+    "roc_auc": 0.6961380183602406,
+    "average_precision": 0.15099534517943727,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "fermented",
+    "support_pos": 45,
+    "support_neg": 702,
+    "roc_auc": 0.7870528648306426,
+    "average_precision": 0.16440382833303763,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "fishy",
+    "support_pos": 5,
+    "support_neg": 742,
+    "roc_auc": 0.7671159029649596,
+    "average_precision": 0.016574795073780874,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "floral",
+    "support_pos": 109,
+    "support_neg": 638,
+    "roc_auc": 0.7489718443530529,
+    "average_precision": 0.33470515736120593,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "fresh",
+    "support_pos": 51,
+    "support_neg": 696,
+    "roc_auc": 0.7558879873788595,
+    "average_precision": 0.18674860757224726,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "fruit skin",
+    "support_pos": 4,
+    "support_neg": 743,
+    "roc_auc": 0.6852288021534321,
+    "average_precision": 0.016037537550271742,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "fruity",
+    "support_pos": 246,
+    "support_neg": 501,
+    "roc_auc": 0.829243951122146,
+    "average_precision": 0.7092183812099889,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "garlic",
+    "support_pos": 45,
+    "support_neg": 702,
+    "roc_auc": 0.9610952833175055,
+    "average_precision": 0.645675428541449,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "gassy",
+    "support_pos": 4,
+    "support_neg": 743,
+    "roc_auc": 0.7267833109017496,
+    "average_precision": 0.020559891576768005,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "geranium",
+    "support_pos": 8,
+    "support_neg": 739,
+    "roc_auc": 0.8416779431664412,
+    "average_precision": 0.22824782354268125,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "grape",
+    "support_pos": 10,
+    "support_neg": 737,
+    "roc_auc": 0.8153324287652646,
+    "average_precision": 0.08574782689837318,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "grapefruit",
+    "support_pos": 7,
+    "support_neg": 740,
+    "roc_auc": 0.9208494208494209,
+    "average_precision": 0.08533851723110997,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "grassy",
+    "support_pos": 5,
+    "support_neg": 742,
+    "roc_auc": 0.5979784366576819,
+    "average_precision": 0.020774800594596403,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "green",
+    "support_pos": 243,
+    "support_neg": 504,
+    "roc_auc": 0.780578417924097,
+    "average_precision": 0.5874026628876905,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "hawthorn",
+    "support_pos": 4,
+    "support_neg": 743,
+    "roc_auc": 0.8489232839838493,
+    "average_precision": 0.05178195252449509,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "hay",
+    "support_pos": 12,
+    "support_neg": 735,
+    "roc_auc": 0.8463718820861678,
+    "average_precision": 0.21840286222195984,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "hazelnut",
+    "support_pos": 6,
+    "support_neg": 741,
+    "roc_auc": 0.8972109761583446,
+    "average_precision": 0.225241951535055,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "herbal",
+    "support_pos": 88,
+    "support_neg": 659,
+    "roc_auc": 0.731756104290247,
+    "average_precision": 0.3338700364601254,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "honey",
+    "support_pos": 6,
+    "support_neg": 741,
+    "roc_auc": 0.8205128205128205,
+    "average_precision": 0.028251533490663925,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "hyacinth",
+    "support_pos": 2,
+    "support_neg": 745,
+    "roc_auc": 0.602013422818792,
+    "average_precision": 0.00490240892261279,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "jasmin",
+    "support_pos": 2,
+    "support_neg": 745,
+    "roc_auc": 0.7664429530201342,
+    "average_precision": 0.10289017341040463,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "juicy",
+    "support_pos": 2,
+    "support_neg": 745,
+    "roc_auc": 0.5845637583892618,
+    "average_precision": 0.010854577521244187,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "ketonic",
+    "support_pos": 3,
+    "support_neg": 744,
+    "roc_auc": 0.8172043010752689,
+    "average_precision": 0.34133123239268487,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "lactonic",
+    "support_pos": 4,
+    "support_neg": 743,
+    "roc_auc": 0.8610363391655451,
+    "average_precision": 0.08148301407839613,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "lavender",
+    "support_pos": 4,
+    "support_neg": 743,
+    "roc_auc": 0.8781965006729475,
+    "average_precision": 0.03753312332321766,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "leafy",
+    "support_pos": 21,
+    "support_neg": 726,
+    "roc_auc": 0.6603699330972058,
+    "average_precision": 0.08782520191614634,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "leathery",
+    "support_pos": 15,
+    "support_neg": 732,
+    "roc_auc": 0.8354735883424408,
+    "average_precision": 0.10175380239261808,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "lemon",
+    "support_pos": 7,
+    "support_neg": 740,
+    "roc_auc": 0.8104247104247104,
+    "average_precision": 0.03504875380700881,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "lily",
+    "support_pos": 11,
+    "support_neg": 736,
+    "roc_auc": 0.8428853754940712,
+    "average_precision": 0.21614732848087528,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "malty",
+    "support_pos": 19,
+    "support_neg": 728,
+    "roc_auc": 0.8084152689415848,
+    "average_precision": 0.11416175046399539,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "meaty",
+    "support_pos": 98,
+    "support_neg": 649,
+    "roc_auc": 0.9147982767837489,
+    "average_precision": 0.5673769949256318,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "medicinal",
+    "support_pos": 5,
+    "support_neg": 742,
+    "roc_auc": 0.7191374663072776,
+    "average_precision": 0.02453116066323614,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "melon",
+    "support_pos": 4,
+    "support_neg": 743,
+    "roc_auc": 0.7321668909825033,
+    "average_precision": 0.011835547905687974,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "metallic",
+    "support_pos": 27,
+    "support_neg": 720,
+    "roc_auc": 0.6669238683127572,
+    "average_precision": 0.06597189839721505,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "milky",
+    "support_pos": 6,
+    "support_neg": 741,
+    "roc_auc": 0.6376518218623481,
+    "average_precision": 0.01924945541306639,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "mint",
+    "support_pos": 59,
+    "support_neg": 688,
+    "roc_auc": 0.8554394954670871,
+    "average_precision": 0.38863847774830346,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "muguet",
+    "support_pos": 10,
+    "support_neg": 737,
+    "roc_auc": 0.9158751696065129,
+    "average_precision": 0.08904461792549188,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "mushroom",
+    "support_pos": 14,
+    "support_neg": 733,
+    "roc_auc": 0.7180861430520367,
+    "average_precision": 0.12634976551161464,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "musk",
+    "support_pos": 17,
+    "support_neg": 730,
+    "roc_auc": 0.9614826752618856,
+    "average_precision": 0.49529464983707483,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "musty",
+    "support_pos": 32,
+    "support_neg": 715,
+    "roc_auc": 0.7269667832167832,
+    "average_precision": 0.11853367628793186,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "natural",
+    "support_pos": 7,
+    "support_neg": 740,
+    "roc_auc": 0.7810810810810811,
+    "average_precision": 0.035912807999262254,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "nutty",
+    "support_pos": 83,
+    "support_neg": 664,
+    "roc_auc": 0.8576716504572507,
+    "average_precision": 0.48070983516049326,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "odorless",
+    "support_pos": 15,
+    "support_neg": 732,
+    "roc_auc": 0.9520947176684882,
+    "average_precision": 0.4020870993930985,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "oily",
+    "support_pos": 36,
+    "support_neg": 711,
+    "roc_auc": 0.7182372245663385,
+    "average_precision": 0.1462232356009331,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "onion",
+    "support_pos": 65,
+    "support_neg": 682,
+    "roc_auc": 0.9474396571170765,
+    "average_precision": 0.6765435963527304,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "orange",
+    "support_pos": 5,
+    "support_neg": 742,
+    "roc_auc": 0.9641509433962264,
+    "average_precision": 0.09533435801479105,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "orangeflower",
+    "support_pos": 3,
+    "support_neg": 744,
+    "roc_auc": 0.9991039426523297,
+    "average_precision": 0.8055555555555556,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "orris",
+    "support_pos": 3,
+    "support_neg": 744,
+    "roc_auc": 0.8328853046594982,
+    "average_precision": 0.03304572802753228,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "ozone",
+    "support_pos": 4,
+    "support_neg": 743,
+    "roc_auc": 0.7602624495289367,
+    "average_precision": 0.01885367249058287,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "peach",
+    "support_pos": 10,
+    "support_neg": 737,
+    "roc_auc": 0.8055630936227951,
+    "average_precision": 0.060177543591824145,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "pear",
+    "support_pos": 11,
+    "support_neg": 736,
+    "roc_auc": 0.6872529644268774,
+    "average_precision": 0.05009870184111411,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "phenolic",
+    "support_pos": 13,
+    "support_neg": 734,
+    "roc_auc": 0.7826451477677636,
+    "average_precision": 0.08633180592500317,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "pine",
+    "support_pos": 11,
+    "support_neg": 736,
+    "roc_auc": 0.9572628458498024,
+    "average_precision": 0.22240133112951316,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "pineapple",
+    "support_pos": 28,
+    "support_neg": 719,
+    "roc_auc": 0.9051758394595668,
+    "average_precision": 0.3595117439344901,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "plum",
+    "support_pos": 6,
+    "support_neg": 741,
+    "roc_auc": 0.5476833108412056,
+    "average_precision": 0.012249019814507395,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "popcorn",
+    "support_pos": 2,
+    "support_neg": 745,
+    "roc_auc": 0.9979865771812081,
+    "average_precision": 0.5,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "potato",
+    "support_pos": 6,
+    "support_neg": 741,
+    "roc_auc": 0.8909131803868646,
+    "average_precision": 0.05394050344190927,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "powdery",
+    "support_pos": 13,
+    "support_neg": 734,
+    "roc_auc": 0.8495074407880947,
+    "average_precision": 0.21838276049264804,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "pungent",
+    "support_pos": 24,
+    "support_neg": 723,
+    "roc_auc": 0.8414591977869986,
+    "average_precision": 0.14321608622426876,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "radish",
+    "support_pos": 11,
+    "support_neg": 736,
+    "roc_auc": 0.7881669960474308,
+    "average_precision": 0.08928389072785686,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "raspberry",
+    "support_pos": 4,
+    "support_neg": 743,
+    "roc_auc": 0.7210632570659489,
+    "average_precision": 0.011421195991508492,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "ripe",
+    "support_pos": 12,
+    "support_neg": 735,
+    "roc_auc": 0.5590702947845805,
+    "average_precision": 0.020914130787414643,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "roasted",
+    "support_pos": 85,
+    "support_neg": 662,
+    "roc_auc": 0.8783365914341568,
+    "average_precision": 0.3803295544443752,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "rose",
+    "support_pos": 32,
+    "support_neg": 715,
+    "roc_auc": 0.7288898601398601,
+    "average_precision": 0.12994978215685024,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "rummy",
+    "support_pos": 10,
+    "support_neg": 737,
+    "roc_auc": 0.6027815468113975,
+    "average_precision": 0.01843412903222929,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "sandalwood",
+    "support_pos": 8,
+    "support_neg": 739,
+    "roc_auc": 0.8722936400541272,
+    "average_precision": 0.21388752757644938,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "savory",
+    "support_pos": 38,
+    "support_neg": 709,
+    "roc_auc": 0.8879444733130428,
+    "average_precision": 0.23442447090619706,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "sharp",
+    "support_pos": 3,
+    "support_neg": 744,
+    "roc_auc": 0.7007168458781362,
+    "average_precision": 0.0467016263869889,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "smoky",
+    "support_pos": 7,
+    "support_neg": 740,
+    "roc_auc": 0.8884169884169885,
+    "average_precision": 0.13214473898965237,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "soapy",
+    "support_pos": 3,
+    "support_neg": 744,
+    "roc_auc": 0.899641577060932,
+    "average_precision": 0.0570984922250745,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "solvent",
+    "support_pos": 6,
+    "support_neg": 741,
+    "roc_auc": 0.8805668016194332,
+    "average_precision": 0.09100133338835836,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "sour",
+    "support_pos": 5,
+    "support_neg": 742,
+    "roc_auc": 0.7336927223719677,
+    "average_precision": 0.014412792118232709,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "spicy",
+    "support_pos": 50,
+    "support_neg": 697,
+    "roc_auc": 0.7766427546628407,
+    "average_precision": 0.38500278938422966,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "strawberry",
+    "support_pos": 4,
+    "support_neg": 743,
+    "roc_auc": 0.8731493943472409,
+    "average_precision": 0.2798418910943373,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "sulfurous",
+    "support_pos": 147,
+    "support_neg": 600,
+    "roc_auc": 0.959875283446712,
+    "average_precision": 0.8305931527190002,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "sweaty",
+    "support_pos": 0,
+    "support_neg": 747,
+    "roc_auc": null,
+    "average_precision": null,
+    "status": "undefined: no positives in this split",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "sweet",
+    "support_pos": 164,
+    "support_neg": 583,
+    "roc_auc": 0.7469041542902565,
+    "average_precision": 0.44902496476190534,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "tea",
+    "support_pos": 9,
+    "support_neg": 738,
+    "roc_auc": 0.7107046070460704,
+    "average_precision": 0.09553123325813281,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "terpenic",
+    "support_pos": 6,
+    "support_neg": 741,
+    "roc_auc": 0.9617633828160144,
+    "average_precision": 0.27856535971455326,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "tobacco",
+    "support_pos": 12,
+    "support_neg": 735,
+    "roc_auc": 0.790702947845805,
+    "average_precision": 0.12292580723503405,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "tomato",
+    "support_pos": 11,
+    "support_neg": 736,
+    "roc_auc": 0.7335721343873518,
+    "average_precision": 0.07250133152715274,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "tropical",
+    "support_pos": 71,
+    "support_neg": 676,
+    "roc_auc": 0.8331110925910492,
+    "average_precision": 0.4507498504455275,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "vanilla",
+    "support_pos": 5,
+    "support_neg": 742,
+    "roc_auc": 0.982210242587601,
+    "average_precision": 0.5292307692307693,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "vegetable",
+    "support_pos": 77,
+    "support_neg": 670,
+    "roc_auc": 0.7979453382438457,
+    "average_precision": 0.28268088938426084,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "vetiver",
+    "support_pos": 7,
+    "support_neg": 740,
+    "roc_auc": 0.8857142857142857,
+    "average_precision": 0.10452889955328991,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "violet",
+    "support_pos": 3,
+    "support_neg": 744,
+    "roc_auc": 0.7764336917562724,
+    "average_precision": 0.026369752741200195,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "warm",
+    "support_pos": 6,
+    "support_neg": 741,
+    "roc_auc": 0.8063427800269906,
+    "average_precision": 0.03987880579442157,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "waxy",
+    "support_pos": 36,
+    "support_neg": 711,
+    "roc_auc": 0.7733239568682607,
+    "average_precision": 0.22826552365185124,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "weedy",
+    "support_pos": 4,
+    "support_neg": 743,
+    "roc_auc": 0.7698519515477793,
+    "average_precision": 0.06015319938587266,
+    "status": "ok",
+    "calibration_mode": "pooled"
+  },
+  {
+    "label": "winey",
+    "support_pos": 14,
+    "support_neg": 733,
+    "roc_auc": 0.7361138179692068,
+    "average_precision": 0.07495100653087733,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  },
+  {
+    "label": "woody",
+    "support_pos": 96,
+    "support_neg": 651,
+    "roc_auc": 0.865431387608807,
+    "average_precision": 0.5499337919516395,
+    "status": "ok",
+    "calibration_mode": "per_label"
+  }
+]

@@ -1,0 +1,11 @@
+# Core ML runtime (shared by the API and the optional legacy Streamlit UI).
+# [tested] = executed in the authoring sandbox.
+# IMPORTANT: The serialized model bundles were trained with scikit-learn 1.9.1.
+# Loading them with a different minor version emits InconsistentVersionWarning.
+# Pin to 1.9.x to avoid compatibility issues.
+numpy>=1.26,<3          # [tested 2.4.4]
+scipy>=1.11,<2          # [tested 1.17.1]
+pandas>=2.1,<4          # [tested 3.0.6]
+scikit-learn==1.9.1     # PINNED: model bundles serialized with 1.9.1; other minor versions may fail
+joblib>=1.4,<2          # [tested 1.5.3] — joblib 1.4+ required by scikit-learn 1.9.1
+matplotlib>=3.8,<4      # [tested 3.11.2]  (report figures only)

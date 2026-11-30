@@ -1,0 +1,53 @@
+{
+  "dataset_sha256": "0c18b6e9f0f99b772203ba4da30a96b3d60db700349376cbafe23512a9baa704",
+  "expected_sha256": "0c18b6e9f0f99b772203ba4da30a96b3d60db700349376cbafe23512a9baa704",
+  "sha256_matches_expected": true,
+  "n_rows": 4983,
+  "n_labels": 138,
+  "label_values": [
+    0,
+    1
+  ],
+  "missing_smiles": 0,
+  "parse_failures_builtin_parser": 0,
+  "exact_duplicate_smiles": 0,
+  "duplicate_graph_hashes_(WL, not_canonical_SMILES)": 3,
+  "multi_component_structures": 140,
+  "structures_with_metal_or_inorganic_atoms": 110,
+  "molecules_with_zero_labels": 0,
+  "labels_per_molecule": {
+    "mean": 4.878988561107766,
+    "median": 4.0,
+    "max": 21
+  },
+  "label_prevalence": {
+    "min": [
+      "chamomile",
+      31
+    ],
+    "max": [
+      "fruity",
+      1902
+    ],
+    "labels_with_<50_positives": 26,
+    "labels_with_<100_positives": 76,
+    "median_positives": 91.0
+  },
+  "scaffold_groups_(builtin_murcko_style)": {
+    "n_groups": 709,
+    "acyclic_molecules": 2236,
+    "acyclic_signature_groups": 171,
+    "singleton_groups": 424,
+    "largest_group_sizes": [
+      762,
+      373,
+      273,
+      159,
+      138
+    ]
+  },
+  "notes": [
+    "Duplicates are checked by exact SMILES and by Weisfeiler-Lehman graph hash (no RDKit canonicalisation here).",
+    "The dataset contains salts, metal complexes and a noble gas entry ([He]); they are kept (not silently removed) and counted above."
+  ]
+}

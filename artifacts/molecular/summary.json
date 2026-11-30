@@ -1,0 +1,230 @@
+{
+  "v1_protocol_reference": {
+    "split": "v1_random_85_15",
+    "feature_set": "fp+core",
+    "model": "lr_balanced",
+    "test": {
+      "roc_auc_macro": 0.8312018425377665,
+      "roc_auc_micro": 0.8875324406749779,
+      "ap_macro": 0.29681415901292446,
+      "ap_micro": 0.33945752001786245,
+      "n_labels": 138,
+      "n_labels_roc_auc_defined": 138,
+      "n_labels_ap_defined": 138,
+      "undefined_roc_auc_labels": [],
+      "undefined_ap_labels": [],
+      "prevalence_micro": 0.03566999922498644
+    },
+    "test_ci95": {
+      "roc_auc_macro": {
+        "low": 0.8180916093777209,
+        "high": 0.8443120756978122,
+        "sd": 0.006689017328913004,
+        "B": 200,
+        "method": "half-sample (delete-d jackknife, d=n/2) normal interval"
+      },
+      "roc_auc_micro": {
+        "low": 0.8812057568978401,
+        "high": 0.8938591244521158,
+        "sd": 0.0032279591753409053,
+        "B": 200,
+        "method": "half-sample (delete-d jackknife, d=n/2) normal interval"
+      },
+      "ap_macro": {
+        "low": 0.2761117593228874,
+        "high": 0.3175165587029615,
+        "sd": 0.010562642829172918,
+        "B": 200,
+        "method": "half-sample (delete-d jackknife, d=n/2) normal interval"
+      },
+      "ap_micro": {
+        "low": 0.32097387922679954,
+        "high": 0.35794116080892535,
+        "sd": 0.009430602190174352,
+        "B": 200,
+        "method": "half-sample (delete-d jackknife, d=n/2) normal interval"
+      }
+    },
+    "test_threshold_0": {
+      "precision_macro": 0.21791132686076953,
+      "recall_macro": 0.43863661726886205,
+      "f1_macro": 0.2827559177037102,
+      "precision_micro": 0.28310311148318684,
+      "recall_micro": 0.551059206952743,
+      "f1_micro": 0.3740436906627339,
+      "confusion_totals": {
+        "tp": 2029,
+        "fp": 5138,
+        "fn": 1653,
+        "tn": 94404
+      },
+      "n_labels_never_predicted": 0
+    },
+    "note": "Same rows and model family as the v1 baseline, but built-in (non-RDKit) features; v1 published AUC macro 0.8284 / micro 0.8875 with RDKit features."
+  },
+  "stability": [
+    {
+      "seed": 42,
+      "split": "random",
+      "feature_set": "fp+core",
+      "model": "lr_balanced",
+      "roc_auc_macro": 0.816880446593699,
+      "ap_macro": 0.2866877337302203,
+      "n_labels_roc_auc_defined": 138
+    },
+    {
+      "seed": 42,
+      "split": "random",
+      "feature_set": "fp+ext",
+      "model": "extra_trees",
+      "roc_auc_macro": 0.8525986033108038,
+      "ap_macro": 0.31363749059598195,
+      "n_labels_roc_auc_defined": 138
+    },
+    {
+      "seed": 42,
+      "split": "scaffold",
+      "feature_set": "fp+core",
+      "model": "lr_balanced",
+      "roc_auc_macro": 0.773805155800267,
+      "ap_macro": 0.18063427314962976,
+      "n_labels_roc_auc_defined": 137
+    },
+    {
+      "seed": 42,
+      "split": "scaffold",
+      "feature_set": "fp+ext",
+      "model": "extra_trees",
+      "roc_auc_macro": 0.8083450342018734,
+      "ap_macro": 0.21148865335340414,
+      "n_labels_roc_auc_defined": 137
+    },
+    {
+      "seed": 43,
+      "split": "random",
+      "feature_set": "fp+core",
+      "model": "lr_balanced",
+      "roc_auc_macro": 0.8271253742681474,
+      "ap_macro": 0.28014326000835105,
+      "n_labels_roc_auc_defined": 138
+    },
+    {
+      "seed": 43,
+      "split": "random",
+      "feature_set": "fp+ext",
+      "model": "extra_trees",
+      "roc_auc_macro": 0.8552017619727559,
+      "ap_macro": 0.320607831122792,
+      "n_labels_roc_auc_defined": 138
+    },
+    {
+      "seed": 43,
+      "split": "scaffold",
+      "feature_set": "fp+core",
+      "model": "lr_balanced",
+      "roc_auc_macro": 0.7821611486465799,
+      "ap_macro": 0.20249483702247648,
+      "n_labels_roc_auc_defined": 137
+    },
+    {
+      "seed": 43,
+      "split": "scaffold",
+      "feature_set": "fp+ext",
+      "model": "extra_trees",
+      "roc_auc_macro": 0.8032112198850339,
+      "ap_macro": 0.21999964637665392,
+      "n_labels_roc_auc_defined": 137
+    },
+    {
+      "seed": 44,
+      "split": "random",
+      "feature_set": "fp+core",
+      "model": "lr_balanced",
+      "roc_auc_macro": 0.83760867507638,
+      "ap_macro": 0.29128861866400824,
+      "n_labels_roc_auc_defined": 138
+    },
+    {
+      "seed": 44,
+      "split": "random",
+      "feature_set": "fp+ext",
+      "model": "extra_trees",
+      "roc_auc_macro": 0.8622922682526617,
+      "ap_macro": 0.3415962092502934,
+      "n_labels_roc_auc_defined": 138
+    },
+    {
+      "seed": 44,
+      "split": "scaffold",
+      "feature_set": "fp+core",
+      "model": "lr_balanced",
+      "roc_auc_macro": 0.7888512005943263,
+      "ap_macro": 0.20896742791647618,
+      "n_labels_roc_auc_defined": 136
+    },
+    {
+      "seed": 44,
+      "split": "scaffold",
+      "feature_set": "fp+ext",
+      "model": "extra_trees",
+      "roc_auc_macro": 0.831932188826253,
+      "ap_macro": 0.24991085647711153,
+      "n_labels_roc_auc_defined": 136
+    },
+    {
+      "seed": 45,
+      "split": "random",
+      "feature_set": "fp+core",
+      "model": "lr_balanced",
+      "roc_auc_macro": 0.8313478284312701,
+      "ap_macro": 0.2898056060270373,
+      "n_labels_roc_auc_defined": 138
+    },
+    {
+      "seed": 45,
+      "split": "random",
+      "feature_set": "fp+ext",
+      "model": "extra_trees",
+      "roc_auc_macro": 0.8631431329864594,
+      "ap_macro": 0.33625065527112036,
+      "n_labels_roc_auc_defined": 138
+    },
+    {
+      "seed": 45,
+      "split": "scaffold",
+      "feature_set": "fp+core",
+      "model": "lr_balanced",
+      "roc_auc_macro": 0.7866702450005744,
+      "ap_macro": 0.20513447803879692,
+      "n_labels_roc_auc_defined": 137
+    },
+    {
+      "seed": 45,
+      "split": "scaffold",
+      "feature_set": "fp+ext",
+      "model": "extra_trees",
+      "roc_auc_macro": 0.8147209868705301,
+      "ap_macro": 0.23153318722341446,
+      "n_labels_roc_auc_defined": 137
+    }
+  ],
+  "selected": {
+    "split": "scaffold",
+    "feature_set": "fp+ext",
+    "model": "random_forest",
+    "params": {
+      "n_estimators": 100,
+      "min_samples_leaf": 3,
+      "max_features": "sqrt",
+      "random_state": 42
+    }
+  },
+  "selection_rule": "highest validation macro average precision on the scaffold split",
+  "bundle": {
+    "path": "models/smell_model_v2/bundle.joblib",
+    "sha256": "64ec466462bc65be78cf3af6682816c7767997392b165eb156ff0217341aaed2",
+    "bytes": 9960556,
+    "outputs_are_calibrated_probabilities": true
+  },
+  "total_seconds": 294.8
+}

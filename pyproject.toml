@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-smell-lab"
+version = "2.1.0"
+description = "Molecular odor prediction and electronic-nose simulation with honest evaluation (CPU-only): Python ML engine, FastAPI backend, Next.js frontend."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Shafiq Ahmed" }]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "pandas>=2.1",
+  "scikit-learn==1.9.1",  # PINNED: model bundles serialized with 1.9.1
+  "joblib>=1.4",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.29", "python-multipart>=0.0.9", "pydantic>=2.6"]
+legacy-ui = ["streamlit>=1.40,<2"]
+hardware = ["pyserial>=3.5"]
+rdkit = ["rdkit>=2023.9"]      # optional: structure drawing and cross-checks only
+dev = ["pytest>=8", "httpx>=0.27", "ruff>=0.6", "mypy>=1.10", "pandas-stubs"]
+
+[project.scripts]
+smell-lab = "smell_lab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["smell_lab*", "api*"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E731", "E741", "B905", "UP007", "UP045", "E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E402", "F401", "B011"]
+"scripts/*" = ["E402"]
+"app.py" = ["E402"]
+"api/tests/*" = ["E402", "F401", "B011"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+warn_unused_ignores = true
+check_untyped_defs = false
+files = ["smell_lab", "api"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "api/tests"]
+addopts = "-q"

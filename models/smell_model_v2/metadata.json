@@ -1,0 +1,210 @@
+{
+  "model_version": "2.0.0",
+  "featurizer": "builtin-ecfp4-2048@1.0.0",
+  "feature_set": "fp+ext",
+  "model": "random_forest",
+  "model_params": {
+    "n_estimators": 100,
+    "min_samples_leaf": 3,
+    "max_features": "sqrt",
+    "random_state": 42
+  },
+  "n_labels": 138,
+  "split": {
+    "strategy": "scaffold",
+    "seed": 42,
+    "n_train": 3488,
+    "n_val": 748,
+    "n_test": 747
+  },
+  "threshold_chosen_on_val": 0.14398633320016588,
+  "calibration": {
+    "method": "Platt per label, pooled fallback when <10 val positives",
+    "min_pos": 10,
+    "n_per_label": 82,
+    "n_pooled": 56,
+    "test_report": {
+      "brier_micro": 0.02655410969986661,
+      "brier_macro": 0.026554109699866605,
+      "ece_uniform_10bins": 0.006275008149634365,
+      "ece_nonuniform_9bins": 0.008693905022197619,
+      "mean_predicted": 0.03899943763364062,
+      "observed_rate": 0.03380672448247095,
+      "brier_reference_train_prevalence": 0.030769138011119874,
+      "brier_skill_vs_prevalence": 0.13698883308755572,
+      "reliability_nonuniform": [
+        {
+          "bin": "[0.00,0.01)",
+          "n": 5590,
+          "mean_predicted": 0.007544528291225913,
+          "observed_rate": 0.002325581395348837
+        },
+        {
+          "bin": "[0.01,0.02)",
+          "n": 57424,
+          "mean_predicted": 0.015841745365544894,
+          "observed_rate": 0.005589997213708554
+        },
+        {
+          "bin": "[0.02,0.05)",
+          "n": 27946,
+          "mean_predicted": 0.02917046382577747,
+          "observed_rate": 0.03059471838545767
+        },
+        {
+          "bin": "[0.05,0.10)",
+          "n": 5660,
+          "mean_predicted": 0.06798508443294268,
+          "observed_rate": 0.08409893992932863
+        },
+        {
+          "bin": "[0.10,0.20)",
+          "n": 2915,
+          "mean_predicted": 0.14178680969982352,
+          "observed_rate": 0.14682675814751286
+        },
+        {
+          "bin": "[0.20,0.30)",
+          "n": 1463,
+          "mean_predicted": 0.2448950487944629,
+          "observed_rate": 0.25700615174299385
+        },
+        {
+          "bin": "[0.30,0.50)",
+          "n": 1186,
+          "mean_predicted": 0.3810747898521831,
+          "observed_rate": 0.3954468802698145
+        },
+        {
+          "bin": "[0.50,0.70)",
+          "n": 472,
+          "mean_predicted": 0.5859454434220891,
+          "observed_rate": 0.5084745762711864
+        },
+        {
+          "bin": "[0.70,1.00)",
+          "n": 430,
+          "mean_predicted": 0.8565614237107942,
+          "observed_rate": 0.713953488372093
+        }
+      ]
+    },
+    "raw_output_kind": "raw_vote_share_clipped_to_[0,1]",
+    "raw_output_test_report": {
+      "brier_micro": 0.02675608679508019,
+      "brier_macro": 0.026756085455417633,
+      "ece_uniform_10bins": 0.00630212056077442,
+      "ece_nonuniform_9bins": 0.006302123042363403,
+      "mean_predicted": 0.03319290652871132,
+      "observed_rate": 0.03380672448247095,
+      "brier_reference_train_prevalence": 0.030769138011119874,
+      "brier_skill_vs_prevalence": 0.13042455770419625,
+      "reliability_nonuniform": [
+        {
+          "bin": "[0.00,0.01)",
+          "n": 46329,
+          "mean_predicted": 0.003978360909968615,
+          "observed_rate": 0.003043450106844525
+        },
+        {
+          "bin": "[0.01,0.02)",
+          "n": 18633,
+          "mean_predicted": 0.01442700531333685,
+          "observed_rate": 0.01057263993989159
+        },
+        {
+          "bin": "[0.02,0.05)",
+          "n": 21188,
+          "mean_predicted": 0.03179680556058884,
+          "observed_rate": 0.02364545969416651
+        },
+        {
+          "bin": "[0.05,0.10)",
+          "n": 9051,
+          "mean_predicted": 0.06912583857774734,
+          "observed_rate": 0.06861120318196884
+        },
+        {
+          "bin": "[0.10,0.20)",
+          "n": 4552,
+          "mean_predicted": 0.13952167332172394,
+          "observed_rate": 0.1634446397188049
+        },
+        {
+          "bin": "[0.20,0.30)",
+          "n": 1996,
+          "mean_predicted": 0.24405904114246368,
+          "observed_rate": 0.27955911823647295
+        },
+        {
+          "bin": "[0.30,0.50)",
+          "n": 1123,
+          "mean_predicted": 0.37776634097099304,
+          "observed_rate": 0.4853072128227961
+        },
+        {
+          "bin": "[0.50,0.70)",
+          "n": 209,
+          "mean_predicted": 0.5696437954902649,
+          "observed_rate": 0.8373205741626795
+        },
+        {
+          "bin": "[0.70,1.00)",
+          "n": 5,
+          "mean_predicted": 0.7383518815040588,
+          "observed_rate": 0.6
+        }
+      ]
+    },
+    "caveat": "aggregate calibration only; labels with <10 validation positives use a pooled calibrator and are individually unverified",
+    "outputs_are_calibrated_probabilities": true
+  },
+  "test_metrics_scaffold": {
+    "roc_auc_macro": 0.8127298589984558,
+    "roc_auc_micro": 0.8884963688042117,
+    "ap_macro": 0.20547354939213,
+    "ap_micro": 0.34351112848149484,
+    "n_labels": 138,
+    "n_labels_roc_auc_defined": 137,
+    "n_labels_ap_defined": 137,
+    "undefined_roc_auc_labels": [
+      122
+    ],
+    "undefined_ap_labels": [
+      122
+    ],
+    "prevalence_micro": 0.03380672448247095
+  },
+  "test_ci95": {
+    "roc_auc_macro": {
+      "low": 0.7959303855574708,
+      "high": 0.8295293324394409,
+      "sd": 0.008571317351229448,
+      "B": 200,
+      "method": "half-sample (delete-d jackknife, d=n/2) normal interval"
+    },
+    "roc_auc_micro": {
+      "low": 0.8812854829502194,
+      "high": 0.895707254658204,
+      "sd": 0.003679090970034298,
+      "B": 200,
+      "method": "half-sample (delete-d jackknife, d=n/2) normal interval"
+    },
+    "ap_macro": {
+      "low": 0.1852564364890771,
+      "high": 0.2256906622951829,
+      "sd": 0.010315042981938902,
+      "B": 200,
+      "method": "half-sample (delete-d jackknife, d=n/2) normal interval"
+    },
+    "ap_micro": {
+      "low": 0.3254343207357748,
+      "high": 0.3615879362272149,
+      "sd": 0.009223030497356113,
+      "B": 200,
+      "method": "half-sample (delete-d jackknife, d=n/2) normal interval"
+    }
+  },
+  "random_seed": 42,
+  "trained_on": "scaffold-split TRAIN partition only"
+}

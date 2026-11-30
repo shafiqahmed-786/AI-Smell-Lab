@@ -1,0 +1,7 @@
+{
+  "command": "python tools/run_tests.py tests (pytest-compatible shim; real pytest not installed)",
+  "passed": 128,
+  "failed": 0,
+  "skipped": 1,
+  "seconds": 23.8
+}
