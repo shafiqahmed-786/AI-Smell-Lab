@@ -11,7 +11,7 @@ AI Smell Lab ranks 138 odor descriptors for a molecule, finds similar reference 
 
 ## Quick start
 
-**Windows** (Python 3.10+ and Node.js 20+ on PATH)
+**Windows** (Python 3.11+ and Node.js 20+ on PATH)
 ```bat
 setup.bat      :: once: venv, pip install, npm install + build, artifact checks
 run.bat        :: API http://127.0.0.1:8000 (docs: /docs)  +  UI http://localhost:3000

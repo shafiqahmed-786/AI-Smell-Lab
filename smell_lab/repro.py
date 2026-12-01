@@ -30,7 +30,7 @@ def library_versions(names=("numpy", "scipy", "pandas", "scikit-learn", "joblib"
 
 
 def build_manifest(**sections) -> dict:
-    return {"created_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+    return {"created_utc": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"),
             "python": platform.python_version(), "platform": platform.platform(),
             "libraries": library_versions(), **sections}
 

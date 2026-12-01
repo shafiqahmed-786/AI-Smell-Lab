@@ -57,7 +57,7 @@ def py(o: Any) -> Any:
     """Recursively convert numpy / path objects to JSON-native types (NaN/inf -> None)."""
     if isinstance(o, dict):
         return {str(k): py(v) for k, v in o.items()}
-    if isinstance(o, (list, tuple)):
+    if isinstance(o, list | tuple):
         return [py(v) for v in o]
     if isinstance(o, np.ndarray):
         return py(o.tolist())
@@ -72,7 +72,7 @@ def py(o: Any) -> Any:
 
 def _int(p: dict, key: str, default: int, lo: int, hi: int) -> int:
     v = p.get(key, default)
-    if isinstance(v, bool) or not isinstance(v, (int, float)) or int(v) != v:
+    if isinstance(v, bool) or not isinstance(v, int | float) or int(v) != v:
         raise ApiError(422, "invalid_parameter", f"'{key}' must be an integer", {"field": key})
     if not lo <= int(v) <= hi:
         raise ApiError(422, "invalid_parameter", f"'{key}' must be between {lo} and {hi}", {"field": key, "min": lo, "max": hi})
@@ -232,7 +232,7 @@ def overview() -> dict:
                                             "brier": meta["calibration"]["test_report"]["brier_micro"],
                                             "n_pooled_labels": meta["calibration"]["n_pooled"]}},
         "enose": {"classifier": n.meta["classifier"], "mode": n.meta["mode"], "validation_macro_f1": n.meta["validation"]["macro_f1"],
-                  "standard_accuracy": scen.get("standard"), "worst_scenario": (min(scen, key=scen.get) if scen else None),
+                  "standard_accuracy": scen.get("standard"), "worst_scenario": (min(scen, key=lambda key: scen[key]) if scen else None),
                   "worst_accuracy": (min(scen.values()) if scen else None), "classes": n.classes, "simulation_notice": SIM_NOTICE},
         "engines": {"molecular": "Predicts 138 odor descriptors for a single molecule from a built-in ECFP-style fingerprint.",
                     "enose": "Simulates an 8-channel electronic nose under nuisance variation and classifies the smell, or abstains."},
@@ -364,11 +364,11 @@ def molecule_batch(data: bytes, top_k: int = 5, include_all: bool = False, colum
         raise ApiError(status, "invalid_upload", str(e)) from e
     out, summary = batch_mod.analyze(df, col, predictor(), top_k, include_all)
     preview = json.loads(out.head(500).to_json(orient="records"))
-    dist = out.loc[out["valid"], "top1_descriptor"].value_counts().head(12) if out["valid"].any() else []
+    dist = out.loc[out["valid"], "top1_descriptor"].value_counts().head(12).to_dict() if out["valid"].any() else {}
     log_run("batch", {"top_k": top_k, "include_all": include_all}, {k: summary[k] for k in ("n_rows", "n_valid", "n_invalid")})
     return py({"summary": summary, "columns_in_preview": [c for c in out.columns if c in preview[0]] if preview else [], "rows": preview,
                "rows_total": len(out), "preview_limit": 500, "csv": out.to_csv(index=False),
-               "top1_distribution": [{"label": k, "count": int(v)} for k, v in (dist.items() if len(dist) else [])],
+               "top1_distribution": [{"label": k, "count": int(v)} for k, v in dist.items()],
                "limits": {"max_bytes": C.MAX_UPLOAD_BYTES, "max_rows": C.MAX_BATCH_ROWS}, "stored": False})
 
 
@@ -377,12 +377,13 @@ def _components(payload: dict, p) -> list[dict]:
     comps = payload.get("components")
     if not isinstance(comps, list) or not 1 <= len(comps) <= MAX_COMPONENTS:
         raise ApiError(422, "invalid_parameter", f"'components' must be a list of 1-{MAX_COMPONENTS} items", {"field": "components"})
-    out, bad = [], []
+    out: list[dict[str, str | float]] = []
+    bad: list[dict[str, str | int]] = []
     for i, c in enumerate(comps):
         if not isinstance(c, dict):
             raise ApiError(422, "invalid_parameter", "each component must be an object", {"index": i})
         w = c.get("weight", 1.0)
-        if isinstance(w, bool) or not isinstance(w, (int, float)) or not np.isfinite(w) or w < 0:
+        if isinstance(w, bool) or not isinstance(w, int | float) or not bool(np.isfinite(w)) or w < 0:
             raise ApiError(422, "invalid_weight", "weights must be finite numbers >= 0", {"index": i})
         name = str(c.get("name") or f"Component {i + 1}")[:40]
         smi = _smiles(c.get("smiles"), f"components[{i}].smiles")
@@ -391,7 +392,7 @@ def _components(payload: dict, p) -> list[dict]:
         out.append({"name": name, "smiles": smi, "weight": float(w)})
     if bad:
         raise ApiError(422, "invalid_smiles", "invalid SMILES in mixture", {"components": bad})
-    if sum(c["weight"] for c in out) <= 0:
+    if sum(float(c["weight"]) for c in out) <= 0:
         raise ApiError(422, "invalid_weight", "at least one weight must be positive")
     return out
 
@@ -533,17 +534,24 @@ def research() -> dict:
 # ------------------------------------------------------------------------------------------------ hardware
 def hardware_status() -> dict:
     from smell_lab.hardware.protocol import GAS_RANGE_OHM, HEATER_PROFILES_C
-    from smell_lab.hardware.readiness import (MIN_CLASSES, MIN_DISTINCT_DAYS, MIN_SESSIONS_PER_CLASS, MIN_VALID_CYCLES_PER_CLASS,
-                                               MIN_VALID_FRACTION, dataset_report, real_classification_enabled)
-    have_serial = importlib.util.find_spec("serial") is not None
+    from smell_lab.hardware.readiness import (
+        MIN_CLASSES,
+        MIN_DISTINCT_DAYS,
+        MIN_SESSIONS_PER_CLASS,
+        MIN_VALID_CYCLES_PER_CLASS,
+        MIN_VALID_FRACTION,
+        dataset_report,
+        real_classification_enabled,
+    )
+    have_serial: bool | str = importlib.util.find_spec("serial") is not None
     ports: list[dict] = []
     if have_serial:
         try:
-            import serial.tools.list_ports  # type: ignore
+            import serial.tools.list_ports
             ports = [{"device": x.device, "description": x.description} for x in serial.tools.list_ports.comports()]
         except Exception as e:
             ports = []
-            have_serial = f"installed but port listing failed: {e}"  # type: ignore[assignment]
+            have_serial = f"installed but port listing failed: {e}"
     rec = C.PROJECT_ROOT / "recordings"
     enabled, reasons = real_classification_enabled(rec)
     return py({

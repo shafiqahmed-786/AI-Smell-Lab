@@ -11,7 +11,6 @@ import logging
 from typing import Any
 
 import numpy as np
-
 from config import N_SENSORS, SIMULATOR_VERSION
 
 logger = logging.getLogger(__name__)

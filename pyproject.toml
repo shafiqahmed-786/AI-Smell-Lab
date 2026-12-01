@@ -7,7 +7,7 @@ name = "ai-smell-lab"
 version = "2.1.0"
 description = "Molecular odor prediction and electronic-nose simulation with honest evaluation (CPU-only): Python ML engine, FastAPI backend, Next.js frontend."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "Shafiq Ahmed" }]
 dependencies = [
@@ -34,20 +34,21 @@ include = ["smell_lab*", "api*"]
 
 [tool.ruff]
 line-length = 140
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP"]
-ignore = ["E731", "E741", "B905", "UP007", "UP045", "E501"]
+ignore = ["E701", "E702", "E731", "E741", "B905", "UP007", "E501"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["E402", "F401", "B011"]
 "scripts/*" = ["E402"]
 "app.py" = ["E402"]
 "api/tests/*" = ["E402", "F401", "B011"]
+"api/check.py" = ["UP036"]
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.11"
 ignore_missing_imports = true
 warn_unused_ignores = true
 check_untyped_defs = false

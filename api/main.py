@@ -20,7 +20,7 @@ from starlette.concurrency import run_in_threadpool
 
 from api import services as S
 from api.dependencies import cors_origins
-from api.routers import batch, enose, health, hardware, mixtures, molecules, odor_map, overview, research, similarity, sniff
+from api.routers import batch, enose, hardware, health, mixtures, molecules, odor_map, overview, research, similarity, sniff
 
 log = logging.getLogger("api")
 

@@ -6,8 +6,7 @@ import numpy as np
 import pytest
 
 from smell_lab.chem.descriptors import functional_groups
-from smell_lab.chem.minimol import (SmilesError, circular_fingerprint, graph_hash, is_valid_smiles, parse_smiles,
-                                    scaffold_key)
+from smell_lab.chem.minimol import SmilesError, circular_fingerprint, graph_hash, is_valid_smiles, parse_smiles, scaffold_key
 
 KNOWN = {  # formula, average molecular weight (standard reference values)
     "CCO": ("C2H6O", 46.069), "COc1cc(C=O)ccc1O": ("C8H8O3", 152.149), "c1ccccc1": ("C6H6", 78.114),

@@ -15,8 +15,10 @@ import os
 import time
 import traceback
 import uuid
+from collections.abc import Callable
+from email.message import EmailMessage
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from typing import Any, Callable
+from typing import Any, cast
 from urllib.parse import parse_qs, urlparse
 
 from api import services as S
@@ -33,16 +35,19 @@ def allowed_origins() -> list[str]:
 
 def parse_multipart(content_type: str, body: bytes) -> tuple[dict[str, str], dict[str, tuple[str, bytes]]]:
     from email.parser import BytesParser
-    msg = BytesParser(policy=email.policy.HTTP).parsebytes(b"Content-Type: " + content_type.encode() + b"\r\nMIME-Version: 1.0\r\n\r\n" + body)
+    msg = cast(EmailMessage, BytesParser(policy=email.policy.HTTP).parsebytes(
+        b"Content-Type: " + content_type.encode() + b"\r\nMIME-Version: 1.0\r\n\r\n" + body))
     if not msg.is_multipart():
         raise S.ApiError(400, "invalid_multipart", "request is not valid multipart/form-data")
     fields: dict[str, str] = {}
     files: dict[str, tuple[str, bytes]] = {}
     for part in msg.iter_parts():
         name = part.get_param("name", header="content-disposition")
-        if not name:
+        if not isinstance(name, str) or not name:
             continue
-        data = part.get_payload(decode=True) or b""
+        data = part.get_payload(decode=True)
+        if not isinstance(data, bytes):
+            raise S.ApiError(400, "invalid_multipart", "multipart fields must contain byte payloads")
         fn = part.get_filename()
         if fn is not None:
             files[name] = (fn, data)

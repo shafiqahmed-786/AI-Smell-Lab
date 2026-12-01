@@ -48,7 +48,7 @@ class SmellPredictor:
         self.threshold: float = bundle["threshold"]
 
     @classmethod
-    def load(cls, path: Path | None = None) -> "SmellPredictor":
+    def load(cls, path: Path | None = None) -> SmellPredictor:
         path = path or (C.SMELL_MODEL_DIR / "bundle.joblib")
         if not Path(path).exists():
             raise FileNotFoundError(f"Molecular model not found at {path}. Run: python -m smell_lab.cli train-molecular")

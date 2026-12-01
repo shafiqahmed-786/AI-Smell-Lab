@@ -12,7 +12,7 @@ def log_run(kind: str, config: dict, summary: dict, store_inputs: bool = False, 
             path: Path | None = None) -> dict:
     path = path or (C.HISTORY_DIR / "history.jsonl")
     path.parent.mkdir(parents=True, exist_ok=True)
-    rec = {"utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "kind": kind, "model_version": C.MODEL_VERSION,
+    rec = {"utc": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"), "kind": kind, "model_version": C.MODEL_VERSION,
            "config": config, "summary": summary}
     if store_inputs and inputs:
         rec["inputs"] = inputs

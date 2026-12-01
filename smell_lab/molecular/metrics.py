@@ -138,7 +138,7 @@ def half_sample_ci(Y: np.ndarray, S: np.ndarray, B: int = 200, seed: int = 0, z:
     n = len(Y)
     keys = ("roc_auc_macro", "roc_auc_micro", "ap_macro", "ap_micro")
     point = ranking_summary(Y, S)
-    vals = {k: [] for k in keys}
+    vals: dict[str, list[float]] = {k: [] for k in keys}
     for _ in range(B):
         idx = rng.choice(n, n // 2, replace=False)
         r = ranking_summary(Y[idx], S[idx])

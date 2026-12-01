@@ -90,10 +90,11 @@ class DescriptorScaler:
         self.mean_: np.ndarray | None = None
         self.std_: np.ndarray | None = None
 
-    def fit(self, desc: np.ndarray) -> "DescriptorScaler":
+    def fit(self, desc: np.ndarray) -> DescriptorScaler:
         self.mean_ = desc.mean(axis=0)
-        self.std_ = desc.std(axis=0)
-        self.std_[self.std_ < 1e-8] = 1.0
+        std = desc.std(axis=0)
+        std[std < 1e-8] = 1.0
+        self.std_ = std
         return self
 
     def transform(self, desc: np.ndarray) -> np.ndarray:

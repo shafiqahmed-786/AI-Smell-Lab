@@ -70,7 +70,7 @@ def _cmd_odor_map(a) -> int:
 
 def _cmd_ports(a) -> int:
     try:
-        import serial.tools.list_ports  # type: ignore
+        import serial.tools.list_ports
     except ImportError:
         print("pyserial not installed: pip install pyserial", file=sys.stderr)
         return 3
@@ -80,7 +80,7 @@ def _cmd_ports(a) -> int:
 
 
 def _cmd_record(a) -> int:
-    from smell_lab.hardware.recorder import HardwareUnavailable, SessionMeta, SerialSource, SimulatedDevice, record_session
+    from smell_lab.hardware.recorder import HardwareUnavailable, SerialSource, SessionMeta, SimulatedDevice, record_session
     meta = SessionMeta(sample_id=a.sample_id, label=a.label, notes=a.notes, mode="simulated_device" if a.simulate else "hardware")
     try:
         src = SimulatedDevice(a.cycles, seed=a.seed) if a.simulate else SerialSource(a.port)
@@ -107,7 +107,6 @@ def _cmd_verify(a) -> int:
     for p in (C.SMELL_MODEL_DIR / "bundle.joblib", C.NOSE_MODEL_DIR / "bundle.joblib"):
         if not p.exists():
             bad.append(f"missing {p.relative_to(C.PROJECT_ROOT)}")
-    meta = C.SMELL_MODEL_DIR / "metadata.json"
     mf = C.MOL_ARTIFACTS / "summary.json"
     if mf.exists() and (C.SMELL_MODEL_DIR / "bundle.joblib").exists():
         want = json.loads(mf.read_text())["bundle"]["sha256"]

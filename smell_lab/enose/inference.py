@@ -17,7 +17,7 @@ class NoseModel:
         self.classes = [str(c) for c in bundle["model"].classes_]
 
     @classmethod
-    def load(cls, path: Path | None = None) -> "NoseModel":
+    def load(cls, path: Path | None = None) -> NoseModel:
         path = path or (C.NOSE_MODEL_DIR / "bundle.joblib")
         if not Path(path).exists():
             raise FileNotFoundError(f"E-nose bundle not found at {path}. Run: python -m smell_lab.cli train-enose")

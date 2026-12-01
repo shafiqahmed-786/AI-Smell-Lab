@@ -8,6 +8,7 @@ import pandas as pd
 import pytest
 
 from smell_lab import config as C
+from smell_lab.chem.minimol import SmilesError
 from smell_lab.history import log_run, read_history
 from smell_lab.molecular import batch, mixture
 from smell_lab.molecular.predict import ModelCompatibilityError, SmellPredictor
@@ -109,7 +110,7 @@ def test_similarity_search_finds_itself_and_reports_annotations():
     assert isinstance(res[0]["odor_annotations"], list) and res[0]["odor_annotations"]
     ex = idx.search(idx.smiles[10], k=3, exclude_exact=True)
     assert all(r["tanimoto"] < 0.9999 for r in ex)
-    with pytest.raises(Exception):
+    with pytest.raises(SmilesError):
         idx.search("not-a-smiles")
 
 

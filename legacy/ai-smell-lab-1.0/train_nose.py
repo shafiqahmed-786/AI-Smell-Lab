@@ -6,16 +6,6 @@ import logging
 
 import joblib
 import numpy as np
-from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import (
-    accuracy_score,
-    balanced_accuracy_score,
-    classification_report,
-    confusion_matrix,
-    f1_score,
-)
-from sklearn.model_selection import train_test_split
-
 from config import (
     N_SNIFFS_PER_CLASS,
     NOSE_METADATA,
@@ -26,6 +16,15 @@ from config import (
     SIMULATOR_VERSION,
 )
 from sensor import readings_to_vector, sensor_feature_names, simulate_sniff
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import (
+    accuracy_score,
+    balanced_accuracy_score,
+    classification_report,
+    confusion_matrix,
+    f1_score,
+)
+from sklearn.model_selection import train_test_split
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 logger = logging.getLogger(__name__)
@@ -40,7 +39,7 @@ def main() -> dict:
     rng = np.random.default_rng(RANDOM_SEED)
     X, y = [], []
     for sample in samples:
-        for i in range(N_SNIFFS_PER_CLASS):
+        for _ in range(N_SNIFFS_PER_CLASS):
             seed = int(rng.integers(0, 2**31 - 1))
             reading = simulate_sniff(sample["molecules"], seed=seed)
             X.append(readings_to_vector(reading))

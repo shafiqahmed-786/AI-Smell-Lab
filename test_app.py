@@ -22,7 +22,7 @@ from smell_lab.enose.inference import NoseModel  # noqa: E402
 from smell_lab.enose.simulator import RANDOMIZED, make_dataset, simulate_recipe  # noqa: E402
 from smell_lab.hardware.protocol import make_v2_line, parse_line  # noqa: E402
 from smell_lab.hardware.recorder import SessionMeta, SimulatedDevice, record_session  # noqa: E402
-from smell_lab.molecular import batch, mixture  # noqa: E402
+from smell_lab.molecular import batch  # noqa: E402
 from smell_lab.molecular.predict import SmellPredictor  # noqa: E402
 from smell_lab.molecular.similarity import SimilarityIndex  # noqa: E402
 from smell_lab.repro import sha256_file  # noqa: E402

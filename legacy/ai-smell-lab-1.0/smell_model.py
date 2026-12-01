@@ -16,7 +16,6 @@ from typing import Any
 
 import joblib
 import numpy as np
-
 from config import (
     FINGERPRINT_BITS,
     FINGERPRINT_RADIUS,

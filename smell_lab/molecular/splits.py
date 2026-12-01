@@ -68,7 +68,8 @@ def scaffold_split(group_keys: list[str], Y: np.ndarray, fractions=(0.7, 0.15, 0
     for i, k in enumerate(group_keys):
         by_group[k].append(i)
     groups = list(by_group.values())
-    best, best_score = None, None
+    best: tuple[list[int], list[int], list[int], int] | None = None
+    best_score: tuple[int, float] | None = None
     for t in range(n_trials):
         rng = np.random.default_rng([seed, t])
         tr, va, te = _one_scaffold_split(groups, n, fractions, rng)
@@ -79,7 +80,7 @@ def scaffold_split(group_keys: list[str], Y: np.ndarray, fractions=(0.7, 0.15, 0
         score = (cover, -size_err)
         if best_score is None or score > best_score:
             best, best_score = (tr, va, te, t), score
-    assert best is not None, "scaffold split failed to produce a valid partition"
+    assert best is not None and best_score is not None, "scaffold split failed to produce a valid partition"
     tr, va, te, t = best
     return Split("scaffold", seed, np.sort(tr), np.sort(va), np.sort(te), n_trials,
                  [f"selected trial {t} of {n_trials}; label-coverage score {best_score[0]}"])

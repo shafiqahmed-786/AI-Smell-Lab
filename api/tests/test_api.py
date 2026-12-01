@@ -64,6 +64,7 @@ class FastApiClient(StdClient):
 
     def __init__(self):
         from fastapi.testclient import TestClient
+
         from api.main import app
         self.tc = TestClient(app)
 
@@ -72,7 +73,7 @@ class FastApiClient(StdClient):
         return r.status_code, (r.json() if r.content else None), {k.lower(): v for k, v in r.headers.items()}
 
 
-_clients = []
+_clients: list[StdClient | FastApiClient] = []
 
 
 def clients():

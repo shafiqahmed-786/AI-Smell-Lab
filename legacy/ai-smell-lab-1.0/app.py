@@ -5,11 +5,9 @@ import json
 import logging
 from pathlib import Path
 
-import plotly.express as px
-import plotly.graph_objects as go
-import streamlit as st
-
 import config
+import plotly.express as px
+import streamlit as st
 from config import MODEL_TYPE, SAMPLES_JSON
 
 logging.basicConfig(level=logging.INFO)
@@ -29,7 +27,6 @@ st.markdown(
 @st.cache_resource
 def _load_nose():
     import joblib
-
     from config import NOSE_METADATA, NOSE_MODEL
 
     if not NOSE_MODEL.exists():

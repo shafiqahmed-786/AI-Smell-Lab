@@ -12,12 +12,6 @@ import time
 
 import numpy as np
 import pandas as pd
-from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import average_precision_score, precision_score, recall_score, roc_auc_score
-from sklearn.multiclass import OneVsRestClassifier
-from sklearn.model_selection import train_test_split
-
-import config
 from config import (
     EXPECTED_LABELS,
     MODEL_TYPE,
@@ -28,6 +22,10 @@ from config import (
     SMELL_MODEL_DIR,
     SMELL_MODEL_JOBLIB,
 )
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import average_precision_score, precision_score, recall_score, roc_auc_score
+from sklearn.model_selection import train_test_split
+from sklearn.multiclass import OneVsRestClassifier
 from smell_model import featurize_smiles
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -38,7 +36,6 @@ def main() -> dict:
     if not PROCESSED_CSV.exists():
         raise FileNotFoundError(f"Run scripts/preprocess_data.py first; missing {PROCESSED_CSV}")
     df = pd.read_csv(PROCESSED_CSV)
-    labels = json.loads((SMELL_MODEL_DIR / "labels.json").read_text()) if (SMELL_MODEL_DIR / "labels.json").exists() else None
     # Labels are all columns after nonStereoSMILES/descriptors/canonical_smiles
     label_cols = [c for c in df.columns if c not in ("nonStereoSMILES", "descriptors", "canonical_smiles")]
     assert len(label_cols) == EXPECTED_LABELS, f"Expected 138 labels, got {len(label_cols)}"

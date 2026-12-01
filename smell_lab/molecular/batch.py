@@ -42,6 +42,8 @@ def analyze(df: pd.DataFrame, smiles_col: str, predictor: SmellPredictor, top_k:
             for r, (lab, v) in enumerate(p.top(predictor.labels, top_k), 1):
                 row[f"top{r}_descriptor"], row[f"top{r}_{predictor.value_kind}"] = lab, round(v, 4)
             if include_all_labels:
+                if p.values is None:
+                    raise RuntimeError("valid prediction is missing label values")
                 row.update({f"{lab}": round(float(v), 5) for lab, v in zip(predictor.labels, p.values)})
         rows.append(row)
     out = pd.DataFrame(rows)

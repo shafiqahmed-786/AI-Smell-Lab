@@ -5,6 +5,7 @@ import json
 import tempfile
 from dataclasses import replace
 from pathlib import Path
+from typing import Any
 
 import numpy as np
 import pandas as pd
@@ -272,7 +273,7 @@ def odor_map() -> None:
         st.info("Run `python -m smell_lab.cli odor-map` first.")
         return
     fig, ax = plt.subplots(figsize=(7, 5))
-    sc = ax.scatter(df.pc1, df.pc2, c=df.cluster, s=5, cmap="tab20", alpha=0.6)
+    ax.scatter(df.pc1, df.pc2, c=df.cluster, s=5, cmap="tab20", alpha=0.6)
     ax.set_xlabel(f"PC1 ({s['explained_variance_ratio_pc1_pc2'][0]:.1%} var)")
     ax.set_ylabel(f"PC2 ({s['explained_variance_ratio_pc1_pc2'][1]:.1%} var)")
     st.pyplot(fig)
@@ -291,8 +292,12 @@ def electronic_nose() -> None:
     if not _need_models("nose"):
         return
     R, n = D.recipes(), D.nose()
-    preset = {"Standard": {}, "Increased noise": {"noise_sigma_range": (0.12, 0.20)}, "Humidity shift (82-95 %RH)": {"humidity_range": (82.0, 95.0)},
-              "Sensor drift": {"drift_scale": 0.08, "drift_time_range": (0.7, 1.0)}, "Mixture-ratio shift": {"ratio_sigma": 0.8}}
+    preset: dict[str, dict[str, Any]] = {
+        "Standard": {}, "Increased noise": {"noise_sigma_range": (0.12, 0.20)},
+        "Humidity shift (82-95 %RH)": {"humidity_range": (82.0, 95.0)},
+        "Sensor drift": {"drift_scale": 0.08, "drift_time_range": (0.7, 1.0)},
+        "Mixture-ratio shift": {"ratio_sigma": 0.8},
+    }
     name = st.selectbox("Recipe", list(R))
     cond = st.selectbox("Condition", list(preset))
     sniffs = st.slider("Sniffs averaged", 1, 10, 1)
@@ -384,7 +389,7 @@ def hardware_lab() -> None:
     st.warning("Not validated on physical hardware. A BME688 heater sweep is NOT eight independent gas sensors "
                f"(it yields {len(HEATER_PROFILES_C)} time-multiplexed resistance readings at {list(HEATER_PROFILES_C)} °C).")
     try:
-        import serial.tools.list_ports  # type: ignore
+        import serial.tools.list_ports
         ports = [x.device for x in serial.tools.list_ports.comports()]
         st.write(f"pyserial installed. Ports detected: {ports or 'none'}")
     except ImportError:

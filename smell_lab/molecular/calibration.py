@@ -1,6 +1,8 @@
 """Platt calibration (per label, pooled fallback for rare labels) and calibration metrics."""
 from __future__ import annotations
 
+from typing import Any
+
 import numpy as np
 from sklearn.linear_model import LogisticRegression
 
@@ -23,7 +25,7 @@ class PlattCalibrator:
         self.b: np.ndarray | None = None
         self.mode: list[str] = []
 
-    def fit(self, S_val: np.ndarray, Y_val: np.ndarray) -> "PlattCalibrator":
+    def fit(self, S_val: np.ndarray, Y_val: np.ndarray) -> PlattCalibrator:
         L = S_val.shape[1]
         pa, pb = _platt_fit(S_val.ravel(), Y_val.ravel())
         self.a, self.b, self.mode = np.full(L, pa), np.full(L, pb), ["pooled"] * L
@@ -63,7 +65,7 @@ def calibration_report(Y: np.ndarray, P: np.ndarray, train_prevalence: np.ndarra
     yf, pf = Y.ravel().astype(float), P.ravel()
     brier_micro = float(np.mean((pf - yf) ** 2))
     brier_label = np.mean((P - Y) ** 2, axis=0)
-    out = {
+    out: dict[str, Any] = {
         "brier_micro": brier_micro, "brier_macro": float(brier_label.mean()),
         "ece_uniform_10bins": _ece(yf, pf, ECE_EDGES_UNIFORM),
         "ece_nonuniform_9bins": _ece(yf, pf, ECE_EDGES_NONUNIFORM),
@@ -74,11 +76,11 @@ def calibration_report(Y: np.ndarray, P: np.ndarray, train_prevalence: np.ndarra
         out["brier_reference_train_prevalence"] = ref
         out["brier_skill_vs_prevalence"] = float(1 - brier_micro / ref)
     idx = np.digitize(pf, ECE_EDGES_NONUNIFORM[1:-1])
-    rel = []
+    rel_bins = []
     for b in range(len(ECE_EDGES_NONUNIFORM) - 1):
         m = idx == b
         if m.any():
-            rel.append({"bin": f"[{ECE_EDGES_NONUNIFORM[b]:.2f},{min(ECE_EDGES_NONUNIFORM[b+1], 1.0):.2f})",
-                        "n": int(m.sum()), "mean_predicted": float(pf[m].mean()), "observed_rate": float(yf[m].mean())})
-    out["reliability_nonuniform"] = rel
+            rel_bins.append({"bin": f"[{ECE_EDGES_NONUNIFORM[b]:.2f},{min(ECE_EDGES_NONUNIFORM[b+1], 1.0):.2f})",
+                             "n": int(m.sum()), "mean_predicted": float(pf[m].mean()), "observed_rate": float(yf[m].mean())})
+    out["reliability_nonuniform"] = rel_bins
     return out

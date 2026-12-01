@@ -68,7 +68,6 @@ def main() -> int:
 
     print("-- classifier --")
     import joblib
-
     from config import NOSE_METADATA, NOSE_MODEL
 
     check("nose model file exists", NOSE_MODEL.exists())

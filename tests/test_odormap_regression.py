@@ -39,7 +39,7 @@ def test_uint8_negation_wraparound_produces_wrong_argsort():
     # Row with 3 active labels (indices 1, 2, 4)
     row = np.array([0, 1, 1, 0, 1], dtype=np.uint8)
 
-    buggy = _top_labels_buggy(row, labels)
+    assert _top_labels_buggy(row, labels) != _top_labels_fixed(row, labels)
     fixed = _top_labels_fixed(row, labels)
 
     # Fixed version must include all 3 active labels

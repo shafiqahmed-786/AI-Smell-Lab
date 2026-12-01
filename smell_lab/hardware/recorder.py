@@ -13,9 +13,10 @@ import json
 import logging
 import time
 import uuid
+from collections.abc import Callable
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
-from typing import Callable, Protocol
+from typing import Protocol
 
 import numpy as np
 
@@ -66,7 +67,7 @@ class SerialSource:
     def open(self) -> None:
         if self._factory is None:
             try:
-                import serial  # type: ignore
+                import serial
             except ImportError as e:
                 raise HardwareUnavailable("pyserial not installed (pip install pyserial)") from e
             self._factory = serial.Serial
@@ -76,6 +77,8 @@ class SerialSource:
             raise HardwareUnavailable(f"cannot open {self.port}: {e}") from e
 
     def readline(self) -> str | None:
+        if self._ser is None:
+            raise HardwareUnavailable("serial source is not open")
         try:
             raw = self._ser.readline()
         except Exception as e:
@@ -134,7 +137,7 @@ def record_session(source: LineSource, meta: SessionMeta, out_dir: Path, n_cycle
     """Record up to ``n_cycles`` readings; returns the session summary (also written as .meta.json)."""
     out_dir.mkdir(parents=True, exist_ok=True)
     csv_path = out_dir / f"{meta.session_id}_{meta.sample_id}.csv"
-    meta.started_utc = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    meta.started_utc = dt.datetime.now(dt.UTC).isoformat(timespec="seconds")
     c = dict.fromkeys(["rows", "valid_rows", "invalid_rows", "garbled_lines", "timeouts", "disconnects", "seq_gaps", "firmware_errors"], 0)
     last_seq, cycle, timeouts, reconnects = None, 0, 0, 0
     source.open()
@@ -168,6 +171,8 @@ def record_session(source: LineSource, meta: SessionMeta, out_dir: Path, n_cycle
             timeouts = 0
             p = parse_line(line)
             if p.kind == "meta":
+                if p.meta is None:
+                    raise ValueError("metadata parse result is missing metadata")
                 meta.firmware = p.meta.get("fw", meta.firmware)
                 meta.device = p.meta.get("device", meta.device)
                 if "heater_ms" in p.meta:
@@ -184,19 +189,21 @@ def record_session(source: LineSource, meta: SessionMeta, out_dir: Path, n_cycle
                 log.warning("dropped garbled line (%s)", p.reason)
                 continue
             r = p.reading
+            if r is None:
+                raise ValueError(f"{p.kind} parse result is missing a reading")
             if r.seq is not None and last_seq is not None and r.seq > last_seq + 1:
                 c["seq_gaps"] += r.seq - last_seq - 1
             last_seq = r.seq if r.seq is not None else last_seq
             c["rows"] += 1
             c["valid_rows" if r.valid else "invalid_rows"] += 1
             w.writerow([meta.session_id, meta.sample_id, meta.label, cycle,
-                        dt.datetime.now(dt.timezone.utc).isoformat(timespec="milliseconds"), r.device_ms, r.seq,
+                        dt.datetime.now(dt.UTC).isoformat(timespec="milliseconds"), r.device_ms, r.seq,
                         r.temperature_c, r.humidity_pct, r.pressure_hpa, *[r.gas_ohm[t] for t in HEATER_PROFILES_C],
                         int(r.valid), "; ".join(r.issues)])
             f.flush()
             cycle += 1
     source.close()
-    meta.finished_utc = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    meta.finished_utc = dt.datetime.now(dt.UTC).isoformat(timespec="seconds")
     meta.counters = c
     summary = {"csv": str(csv_path), **asdict(meta), "requested_cycles": n_cycles, "complete": cycle >= n_cycles}
     (out_dir / f"{meta.session_id}_{meta.sample_id}.meta.json").write_text(json.dumps(summary, indent=2))

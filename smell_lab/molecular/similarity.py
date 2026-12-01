@@ -23,7 +23,7 @@ class SimilarityIndex:
         self.bits, self.smiles, self.Y, self.labels = bits, smiles, Y, labels
 
     @classmethod
-    def from_dataset(cls) -> "SimilarityIndex":
+    def from_dataset(cls) -> SimilarityIndex:
         fb, smiles, Y, labels = load_or_build_features(C.RAW_CSV, C.PROCESSED_DIR)
         return cls(fb.bits, smiles, Y, labels)
 

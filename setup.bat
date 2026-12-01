@@ -7,9 +7,9 @@ echo  AI Smell Lab 2.1 - setup
 echo ============================================================
 
 where python >nul 2>nul
-if errorlevel 1 ( echo [X] Python was not found on PATH. Install Python 3.10+ from https://www.python.org/downloads/ and tick "Add python.exe to PATH". & exit /b 1 )
-python -c "import sys; sys.exit(0 if sys.version_info >= (3, 10) else 1)"
-if errorlevel 1 ( echo [X] Python 3.10 or newer is required. & python --version & exit /b 1 )
+if errorlevel 1 ( echo [X] Python was not found on PATH. Install Python 3.11+ from https://www.python.org/downloads/ and tick "Add python.exe to PATH". & exit /b 1 )
+python -c "import sys; sys.exit(0 if sys.version_info >= (3, 11) else 1)"
+if errorlevel 1 ( echo [X] Python 3.11 or newer is required. & python --version & exit /b 1 )
 echo [OK] Python found:
 python --version
 

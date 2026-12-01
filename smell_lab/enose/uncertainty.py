@@ -15,7 +15,7 @@ UNKNOWN = "Unknown / Insufficient confidence"
 class NoveltyDetector:
     """Min over classes of squared Mahalanobis distance, with one shrinkage-pooled covariance."""
 
-    def fit(self, X: np.ndarray, y: np.ndarray) -> "NoveltyDetector":
+    def fit(self, X: np.ndarray, y: np.ndarray) -> NoveltyDetector:
         self.classes_ = sorted(set(y.tolist()))
         self.means_ = np.array([X[y == c].mean(0) for c in self.classes_])
         resid = np.vstack([X[y == c] - X[y == c].mean(0) for c in self.classes_])
@@ -38,7 +38,7 @@ class AbstentionRule:
     def __init__(self, target_frr: float = 0.05):
         self.target_frr = target_frr
 
-    def fit(self, conf_val: np.ndarray, nov_val: np.ndarray) -> "AbstentionRule":
+    def fit(self, conf_val: np.ndarray, nov_val: np.ndarray) -> AbstentionRule:
         half = self.target_frr / 2.0
         self.tau_conf = float(np.quantile(conf_val, half))
         self.tau_nov = float(np.quantile(nov_val, 1.0 - half))

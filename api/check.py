@@ -51,8 +51,8 @@ def main() -> int:
         print(f"[ OK ] {msg}")
 
     print(f"Python {sys.version.split()[0]}")
-    if sys.version_info < (3, 10):
-        bad.append("Python 3.10 or newer is required")
+    if sys.version_info < (3, 11):
+        bad.append("Python 3.11 or newer is required")
 
     # ── Core ML packages ────────────────────────────────────────────────────
     for mod in ("numpy", "scipy", "pandas", "sklearn", "joblib"):

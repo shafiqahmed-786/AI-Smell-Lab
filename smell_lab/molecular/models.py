@@ -31,7 +31,7 @@ class OvRLogistic:
                  seed: int = 42, n_jobs: int = 1):
         self.C, self.class_weight, self.max_iter, self.seed, self.n_jobs = C, class_weight, max_iter, seed, n_jobs
 
-    def fit(self, X: np.ndarray, Y: np.ndarray) -> "OvRLogistic":
+    def fit(self, X: np.ndarray, Y: np.ndarray) -> OvRLogistic:
         res = Parallel(n_jobs=self.n_jobs)(delayed(_fit_one)(X, Y[:, l], self.C, self.class_weight,
                                                              self.max_iter, self.seed) for l in range(Y.shape[1]))
         L, F = Y.shape[1], X.shape[1]

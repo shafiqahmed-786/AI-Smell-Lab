@@ -8,8 +8,7 @@ import pytest
 
 from smell_lab.hardware import readiness
 from smell_lab.hardware.protocol import crc8, make_v2_line, parse_line
-from smell_lab.hardware.recorder import (HardwareUnavailable, SerialSource, SessionMeta, SimulatedDevice,
-                                         SourceDisconnected, record_session)
+from smell_lab.hardware.recorder import HardwareUnavailable, SerialSource, SessionMeta, SimulatedDevice, SourceDisconnected, record_session
 
 GOOD_V1 = "12345,24.50,45.20,1008.10,40000.0,32000.0,25000.0,20000.0"
 GOOD_V2 = make_v2_line(7, 35000, 24.5, 45.0, 1008.0, [40000, 32000, 25000, 20000])

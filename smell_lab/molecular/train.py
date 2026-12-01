@@ -26,8 +26,15 @@ from smell_lab import config as C
 from smell_lab.chem.minimol import parse_smiles
 from smell_lab.molecular import metrics as M
 from smell_lab.molecular.calibration import PlattCalibrator, calibration_report, sigmoid_scores
-from smell_lab.molecular.featurize import (BUILTIN_NAME, BUILTIN_VERSION, FEATURE_SETS, DescriptorScaler,
-                                           assemble, load_or_build_features, sha256_file)
+from smell_lab.molecular.featurize import (
+    BUILTIN_NAME,
+    BUILTIN_VERSION,
+    FEATURE_SETS,
+    DescriptorScaler,
+    assemble,
+    load_or_build_features,
+    sha256_file,
+)
 from smell_lab.molecular.models import MODEL_NAMES, build_model
 from smell_lab.molecular.splits import Split, random_split, scaffold_split, split_report
 from smell_lab.repro import build_manifest, write_manifest
