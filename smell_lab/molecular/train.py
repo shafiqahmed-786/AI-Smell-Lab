@@ -60,7 +60,7 @@ def audit_dataset(csv: Path, fb, smiles: list[str], Y: np.ndarray, labels: list[
         "structures_with_metal_or_inorganic_atoms": int(sum(1 for m in mols if any(a.symbol in metal for a in m.atoms))),
         "molecules_with_zero_labels": int((Y.sum(1) == 0).sum()),
         "labels_per_molecule": {"mean": float(Y.sum(1).mean()), "median": float(np.median(Y.sum(1))), "max": int(Y.sum(1).max())},
-        "label_prevalence": {"min": [labels[int(prev.argmin())], int(prev.min())], "max": [labels[int(prev.argmax())], int(prev.max())],
+        "label_prevalence": {"min": [labels[int(prev.argmin(axis=None))], int(prev.min())], "max": [labels[int(prev.argmax(axis=None))], int(prev.max())],
                              "labels_with_<50_positives": int((prev < 50).sum()), "labels_with_<100_positives": int((prev < 100).sum()),
                              "median_positives": float(np.median(prev))},
         "scaffold_groups_(builtin_murcko_style)": {"n_groups": len(keys),
