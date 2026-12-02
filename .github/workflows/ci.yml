@@ -40,5 +40,5 @@ jobs:
       - name: start API + web and run browser tests
         working-directory: frontend
         run: |
-          (python -m api --host 127.0.0.1 --port 8000 &) ; (npm run start &) ; sleep 25
+          (PYTHONPATH=.. python -m api --host 127.0.0.1 --port 8000 &) ; (npm run start &) ; sleep 25
           npx playwright test

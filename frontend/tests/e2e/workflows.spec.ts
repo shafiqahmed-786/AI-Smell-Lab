@@ -74,7 +74,7 @@ test("Molecule Explorer: client-side and server-side validation messages for inv
   await expect(page.getByTestId("molecule-result")).toBeVisible();
   await page.getByTestId("smiles-input").fill("C C");
   await page.getByTestId("predict").click();
-  await expect(page.getByRole("alert")).toContainText("cannot contain spaces");
+  await expect(page.getByText("A SMILES string cannot contain spaces.", { exact: true })).toBeVisible();
   await page.getByTestId("smiles-input").fill("C1CC");
   await page.getByTestId("predict").click();
   await expect(page.getByRole("alert").first()).toContainText("Invalid SMILES");
@@ -109,7 +109,7 @@ test("Batch Analyzer: upload, validation counts, invalid-row report, distributio
 test("Batch Analyzer: rejects non-CSV files and shows server errors for CSVs without a SMILES column", async ({ page }) => {
   await page.goto("/batch");
   await page.getByTestId("csv-input").setInputFiles({ name: "notes.txt", mimeType: "text/plain", buffer: Buffer.from("hello") });
-  await expect(page.getByRole("alert")).toContainText("Choose a .csv file");
+  await expect(page.getByText("Choose a .csv file.", { exact: true })).toBeVisible();
   await page.getByTestId("csv-input").setInputFiles({ name: "x.csv", mimeType: "text/csv", buffer: Buffer.from("a,b\n1,2\n") });
   await page.getByTestId("run-batch").click();
   await expect(page.getByTestId("error-state")).toContainText("no SMILES column");
@@ -124,7 +124,7 @@ test("Mixture Lab: edit weights, add and remove compounds, validation, live pred
   await expect.poll(async () => page.getByLabel("Mixture odor descriptors").innerText(), { timeout: 15000 }).not.toBe(before);
   await page.getByTestId("add-smiles").fill("not-a-smiles!");
   await page.getByTestId("add-compound").click();
-  await expect(page.getByRole("alert")).toContainText("Unsupported character");
+  await expect(page.getByText("Unsupported character in SMILES.", { exact: true })).toBeVisible();
   await page.getByTestId("add-name").fill("Limonene");
   await page.getByTestId("add-smiles").fill("CC1=CCC(CC1)C(C)=C");
   await page.getByTestId("add-compound").click();
