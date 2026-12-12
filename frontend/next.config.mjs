@@ -1,9 +1,10 @@
+import { fileURLToPath } from "node:url";
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
-  // Set the workspace root explicitly to suppress the multiple-lockfiles warning
-  // when there is an ancestor package-lock.json (e.g., a global npm install).
-  outputFileTracingRoot: new URL("../", import.meta.url).pathname.replace(/\/$/, ""),
+  // Pin tracing root to frontend/ so Vercel (Root Directory = frontend) and local multi-lockfile setups match.
+  outputFileTracingRoot: fileURLToPath(new URL(".", import.meta.url)),
 };
 export default nextConfig;

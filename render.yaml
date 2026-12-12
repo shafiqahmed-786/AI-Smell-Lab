@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ai-smell-lab-api
+    runtime: python
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install -r requirements-api.txt && python -m smell_lab.cli verify && python -m api.check
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.6
+      - key: SMELL_LAB_CORS_ORIGINS
+        sync: false
+      - key: SMELL_LAB_CORS_ORIGIN_REGEX
+        sync: false

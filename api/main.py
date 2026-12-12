@@ -19,7 +19,7 @@ from fastapi.responses import JSONResponse
 from starlette.concurrency import run_in_threadpool
 
 from api import services as S
-from api.dependencies import cors_origins
+from api.dependencies import cors_origin_regex, cors_origins
 from api.routers import batch, enose, hardware, health, mixtures, molecules, odor_map, overview, research, similarity, sniff
 
 log = logging.getLogger("api")
@@ -35,8 +35,9 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="AI Smell Lab API", version=S.API_VERSION, lifespan=lifespan,
               description="Thin HTTP layer over the smell_lab Python package. Molecular outputs are model predictions; "
                           "electronic-nose outputs are SIMULATED. See docs/API.md.")
-app.add_middleware(CORSMiddleware, allow_origins=cors_origins(), allow_methods=["GET", "POST", "OPTIONS"],
-                   allow_headers=["Content-Type", "X-Request-ID"], expose_headers=["X-Request-ID"])
+app.add_middleware(CORSMiddleware, allow_origins=cors_origins(), allow_origin_regex=cors_origin_regex(),
+                   allow_methods=["GET", "POST", "OPTIONS"], allow_headers=["Content-Type", "X-Request-ID"],
+                   expose_headers=["X-Request-ID"])
 
 
 @app.middleware("http")
