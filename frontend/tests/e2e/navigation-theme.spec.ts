@@ -38,10 +38,15 @@ test("night mode applies everywhere, persists across navigation and reload, and 
   await page.goto("/");
   expect(await theme(page)).toBe("light");
   const lightBg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+  const lightFg = await page.evaluate(() => getComputedStyle(document.body).color);
   await page.getByTestId("theme-dark").click();
   expect(await theme(page)).toBe("dark");
+  // body transitions background-color/color over 0.25s; poll until the transition settles to the dark palette
+  await expect.poll(() => page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe("rgb(21, 25, 23)");
+  await expect.poll(() => page.evaluate(() => getComputedStyle(document.body).color)).toBe("rgb(240, 242, 236)");
   const darkBg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
   expect(darkBg).not.toBe(lightBg);
+  expect(await page.evaluate(() => getComputedStyle(document.body).color)).not.toBe(lightFg);
   expect(await page.evaluate(() => localStorage.getItem("asl-theme"))).toBe("dark");
   for (const id of ["research", "odor-map", "hardware"]) { await page.getByTestId(`nav-${id}`).click(); expect(await theme(page)).toBe("dark"); }
   await page.reload();
